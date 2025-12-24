@@ -1,0 +1,1 @@
+AddPackage ungoogled-chromium-bin

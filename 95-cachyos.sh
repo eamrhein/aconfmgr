@@ -1,0 +1,2 @@
+AddPackage cachyos-zsh-config
+

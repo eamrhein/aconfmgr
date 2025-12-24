@@ -1,0 +1,5 @@
+AddPackage efibootmgr
+AddPackage efitools
+AddPackage plymouth
+AddPackage mkinitcpio
+AddPackage dmidecode

@@ -10,4 +10,4 @@ AddPackage ttf-jetbrains-mono-nerd
 AddPackage ttf-meslo-nerd
 AddPackage ttf-victor-mono-nerd
 AddPackage powerline-fonts
-AddPackage apple-fonts
+AddPackage --foreign apple-fonts

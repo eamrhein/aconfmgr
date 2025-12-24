@@ -1,0 +1,1 @@
+CopyFile /etc/lsb-release

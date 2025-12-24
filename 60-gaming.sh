@@ -1,7 +1,7 @@
 AddPackage cachyos-gaming-meta
 AddPackage cachyos-gaming-applications
 AddPackage protonup-qt
-AddPackage bottles
+AddPackage --foreign bottles
 AddPackage lib32-mesa
 AddPackage lib32-opencl-mesa
 AddPackage lib32-vulkan-radeon
