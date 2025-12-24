@@ -1,0 +1,75 @@
+%NAME%
+avahi
+
+%VERSION%
+1:0.9rc2-1.1
+
+%BASE%
+avahi
+
+%DESC%
+Service Discovery for Linux using mDNS/DNS-SD (compatible with Bonjour)
+
+%URL%
+https://github.com/avahi/avahi
+
+%ARCH%
+x86_64_v3
+
+%INSTALLED_DB%
+cachyos-extra-v3
+
+%BUILDDATE%
+1754396953
+
+%INSTALLDATE%
+1765048812
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+2054533
+
+%REASON%
+1
+
+%LICENSE%
+LGPL-2.1-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+bash
+dbus
+expat
+gdbm
+glib2
+glibc
+libcap
+libdaemon
+systemd-libs
+libdbus-1.so=3-64
+
+%OPTDEPENDS%
+gtk3: avahi-discover, avahi-discover-standalone, bshell, bssh, bvnc
+libevent: libevent bindings
+nss-mdns: NSS support for mDNS
+python-dbus: avahi-bookmarks, avahi-discover
+python-gobject: avahi-bookmarks, avahi-discover
+python-twisted: avahi-bookmarks
+
+%PROVIDES%
+libavahi-client.so=3-64
+libavahi-common.so=3-64
+libavahi-core.so=7-64
+libavahi-glib.so=1-64
+libavahi-gobject.so=0-64
+libavahi-libevent.so=1-64
+libavahi-ui-gtk3.so=0-64
+libdns_sd.so=1-64
+
+%XDATA%
+pkgtype=pkg
+

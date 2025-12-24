@@ -1,0 +1,46 @@
+%NAME%
+python-siphash24
+
+%VERSION%
+1.8-2.1
+
+%BASE%
+python-siphash24
+
+%DESC%
+Streaming-capable SipHash implementation
+
+%URL%
+https://github.com/dnicolodi/python-siphash24
+
+%ARCH%
+x86_64_v3
+
+%BUILDDATE%
+1766181260
+
+%INSTALLDATE%
+1766207981
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+221258
+
+%REASON%
+1
+
+%LICENSE%
+Apache-2.0 OR LGPL-2.1-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+glibc
+python
+
+%XDATA%
+pkgtype=pkg
+

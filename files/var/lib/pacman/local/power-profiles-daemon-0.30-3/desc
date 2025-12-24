@@ -1,0 +1,54 @@
+%NAME%
+power-profiles-daemon
+
+%VERSION%
+0.30-3
+
+%BASE%
+power-profiles-daemon
+
+%DESC%
+Makes power profiles handling available over D-Bus
+
+%URL%
+https://gitlab.freedesktop.org/upower/power-profiles-daemon
+
+%ARCH%
+x86_64
+
+%INSTALLED_DB%
+cachyos
+
+%BUILDDATE%
+1753659638
+
+%INSTALLDATE%
+1765654808
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+157827
+
+%LICENSE%
+GPL-3.0-only
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+gcc-libs
+glib2
+glibc
+libgudev
+polkit
+upower
+
+%OPTDEPENDS%
+python-gobject: for powerprofilesctl
+scx-scheds: for integration with scx_loader
+
+%XDATA%
+pkgtype=pkg
+

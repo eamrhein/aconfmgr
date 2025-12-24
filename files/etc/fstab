@@ -1,0 +1,19 @@
+# /etc/fstab: static file system information.
+#
+# Use 'blkid' to print the universally unique identifier for a device; this may
+# be used with UUID= as a more robust way to name devices that works even if
+# disks are added and removed. See fstab(5).
+#
+# <file system>             <mount point>  <type>  <options>  <dump>  <pass>
+UUID=14CD-F457                            /boot          vfat    defaults,umask=0077 0 2
+UUID=f77d9ac9-d26f-482e-8c22-dbcce35e66f7 swap           swap    defaults   0 0
+UUID=261bc7c9-68d6-4be1-b801-c900f8b8d2a2 /              btrfs   subvol=/@,defaults,noatime,compress=zstd,commit=120 0 0
+UUID=261bc7c9-68d6-4be1-b801-c900f8b8d2a2 /root          btrfs   subvol=/@root,defaults,noatime,compress=zstd,commit=120 0 0
+UUID=261bc7c9-68d6-4be1-b801-c900f8b8d2a2 /srv           btrfs   subvol=/@srv,defaults,noatime,compress=zstd,commit=120 0 0
+UUID=261bc7c9-68d6-4be1-b801-c900f8b8d2a2 /var/cache     btrfs   subvol=/@cache,defaults,noatime,compress=zstd,commit=120 0 0
+UUID=261bc7c9-68d6-4be1-b801-c900f8b8d2a2 /var/tmp       btrfs   subvol=/@tmp,defaults,noatime,compress=zstd,commit=120 0 0
+UUID=261bc7c9-68d6-4be1-b801-c900f8b8d2a2 /var/log       btrfs   subvol=/@log,defaults,noatime,compress=zstd,commit=120 0 0
+UUID=7bbf8c1b-d061-4fb3-a610-3454c2a9f3eb /home          btrfs   defaults,noatime,compress=zstd,commit=120 0 0
+tmpfs                                     /tmp           tmpfs   defaults,noatime,mode=1777 0 0
+UUID=3c593514-0a60-4ddd-a64b-0db640d32c79 /mnt/storage btrfs noatime,compress=zstd:1,space_cache=v2,degraded,nofail 0 0
+/mnt/storage /home/eric/storage none bind 0 0

@@ -1,0 +1,49 @@
+%NAME%
+lib32-clang
+
+%VERSION%
+21.1.6-1
+
+%BASE%
+lib32-clang
+
+%DESC%
+C language family frontend for LLVM (32-bit)
+
+%URL%
+https://clang.llvm.org/
+
+%ARCH%
+x86_64
+
+%BUILDDATE%
+1763587459
+
+%INSTALLDATE%
+1765048793
+
+%PACKAGER%
+Jan Alexander Steffens (heftig) <heftig@archlinux.org>
+
+%SIZE%
+110113834
+
+%REASON%
+1
+
+%LICENSE%
+Apache-2.0 WITH LLVM-exception
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+lib32-llvm-libs
+clang
+
+%OPTDEPENDS%
+lib32-llvm: referenced by some clang headers
+
+%XDATA%
+pkgtype=pkg
+

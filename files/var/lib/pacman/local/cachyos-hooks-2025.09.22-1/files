@@ -1,0 +1,17 @@
+%FILES%
+usr/
+usr/bin/
+usr/bin/update-initramfs
+usr/share/
+usr/share/libalpm/
+usr/share/libalpm/hooks/
+usr/share/libalpm/hooks/cachyos-branding.hook
+usr/share/libalpm/hooks/cachyos-nvidia.hook
+usr/share/libalpm/hooks/cachyos-plymouth-initramfs.hook
+usr/share/libalpm/hooks/cachyos-reboot-required.hook
+usr/share/libalpm/hooks/lsb-release.hook
+usr/share/libalpm/hooks/os-release.hook
+usr/share/libalpm/scripts/
+usr/share/libalpm/scripts/cachyos-branding
+usr/share/libalpm/scripts/cachyos-reboot-required
+

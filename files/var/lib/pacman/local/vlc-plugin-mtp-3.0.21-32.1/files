@@ -1,0 +1,10 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/access/
+usr/lib/vlc/plugins/access/libaccess_mtp_plugin.so
+usr/lib/vlc/plugins/services_discovery/
+usr/lib/vlc/plugins/services_discovery/libmtp_plugin.so
+

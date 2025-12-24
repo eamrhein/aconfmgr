@@ -1,0 +1,57 @@
+%NAME%
+alsa-plugins
+
+%VERSION%
+1:1.2.12-5.1
+
+%BASE%
+alsa-plugins
+
+%DESC%
+Additional ALSA plugins
+
+%URL%
+https://www.alsa-project.org
+
+%ARCH%
+x86_64_v3
+
+%INSTALLED_DB%
+cachyos-extra-v3
+
+%BUILDDATE%
+1759609341
+
+%INSTALLDATE%
+1765048871
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+406238
+
+%LICENSE%
+GPL-2.0-or-later
+LGPL-2.1-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+alsa-lib
+libasound.so=2-64
+glibc
+
+%OPTDEPENDS%
+dbus: for maemo plugin
+ffmpeg: for pcm_a52 plugin
+jack: for pcm_jack plugin
+libavtp: for pcm_aaf plugin
+libsamplerate: for rate_samplerate plugin
+libpulse: for conf_pulse, ctl_pulse and pcm_pulse plugins
+speexdsp: for pcm_speex and rate_speexrate plugins
+
+%XDATA%
+pkgtype=split
+

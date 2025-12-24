@@ -1,0 +1,60 @@
+%NAME%
+cachyos-settings
+
+%VERSION%
+1:1.3.0-1
+
+%BASE%
+cachyos-settings
+
+%DESC%
+CachyOS - Settings
+
+%URL%
+https://github.com/CachyOS/CachyOS-Settings
+
+%ARCH%
+any
+
+%INSTALLED_DB%
+cachyos
+
+%BUILDDATE%
+1766254331
+
+%INSTALLDATE%
+1766516582
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+34474
+
+%GROUPS%
+cachyos
+
+%LICENSE%
+GPL-1.0-only
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+zram-generator
+ananicy-cpp
+cachyos-ananicy-rules
+inxi
+systemd>=256
+
+%OPTDEPENDS%
+libluv: for topmem
+lua-luv: for topmem
+power-profiles-daemon: For game-performance
+
+%PROVIDES%
+ntsync-common
+
+%XDATA%
+pkgtype=pkg
+

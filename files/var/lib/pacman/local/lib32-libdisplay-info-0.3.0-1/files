@@ -1,0 +1,13 @@
+%FILES%
+usr/
+usr/lib32/
+usr/lib32/libdisplay-info.so
+usr/lib32/libdisplay-info.so.0.3.0
+usr/lib32/libdisplay-info.so.3
+usr/lib32/pkgconfig/
+usr/lib32/pkgconfig/libdisplay-info.pc
+usr/share/
+usr/share/licenses/
+usr/share/licenses/lib32-libdisplay-info/
+usr/share/licenses/lib32-libdisplay-info/LICENSE
+

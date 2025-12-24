@@ -1,0 +1,11 @@
+AddPackage accountsservice
+AddPackage haveged
+AddPackage power-profiles-daemon
+AddPackage upower
+AddPackage modemmanager
+AddPackage rtkit
+AddPackage polkit-gnome
+AddPackage gnome-keyring
+AddPackage usb_modeswitch
+AddPackage usbutils
+AddPackage wireless-regdb

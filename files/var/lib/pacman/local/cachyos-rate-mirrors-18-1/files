@@ -1,0 +1,10 @@
+%FILES%
+usr/
+usr/bin/
+usr/bin/cachyos-rate-mirrors
+usr/lib/
+usr/lib/systemd/
+usr/lib/systemd/system/
+usr/lib/systemd/system/cachyos-rate-mirrors.service
+usr/lib/systemd/system/cachyos-rate-mirrors.timer
+

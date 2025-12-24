@@ -1,0 +1,55 @@
+%NAME%
+patool
+
+%VERSION%
+3.1.0-2
+
+%BASE%
+patool
+
+%DESC%
+portable command line archive file manager
+
+%URL%
+https://wummel.github.io/patool/
+
+%ARCH%
+any
+
+%INSTALLED_DB%
+cachyos
+
+%BUILDDATE%
+1734455249
+
+%INSTALLDATE%
+1765774058
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+629418
+
+%REASON%
+1
+
+%LICENSE%
+GPL-3-only
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+python
+
+%OPTDEPENDS%
+lz4: extracting LZ4 archives
+p7zip: extracting ZIP and 7z files
+unarchiver: extracting various formats
+unrar: extracting RAR files
+zstd: extracting ZSTANDARD files
+
+%XDATA%
+pkgtype=pkg
+

@@ -1,0 +1,8 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/stream_extractor/
+usr/lib/vlc/plugins/stream_extractor/libarchive_plugin.so
+

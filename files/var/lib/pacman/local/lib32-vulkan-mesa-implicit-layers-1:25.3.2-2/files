@@ -1,0 +1,10 @@
+%FILES%
+usr/
+usr/lib32/
+usr/lib32/libVkLayer_MESA_anti_lag.so
+usr/lib32/libVkLayer_MESA_device_select.so
+usr/share/
+usr/share/licenses/
+usr/share/licenses/lib32-vulkan-mesa-implicit-layers/
+usr/share/licenses/lib32-vulkan-mesa-implicit-layers/license.rst
+

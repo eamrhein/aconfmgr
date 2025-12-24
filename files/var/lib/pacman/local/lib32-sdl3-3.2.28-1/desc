@@ -1,0 +1,60 @@
+%NAME%
+lib32-sdl3
+
+%VERSION%
+3.2.28-1
+
+%BASE%
+lib32-sdl3
+
+%DESC%
+A library for portable low-level access to a video framebuffer, audio output, mouse, and keyboard (Version 3) - 32-bit
+
+%URL%
+https://www.libsdl.org
+
+%ARCH%
+x86_64
+
+%BUILDDATE%
+1764984680
+
+%INSTALLDATE%
+1765050862
+
+%PACKAGER%
+Sven-Hendrik Haase <svenstaro@archlinux.org>
+
+%SIZE%
+3025629
+
+%REASON%
+1
+
+%LICENSE%
+Zlib
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+sdl3
+lib32-glibc
+lib32-libxext
+lib32-libxrender
+lib32-libx11
+lib32-libgl
+lib32-libxcursor
+lib32-libusb
+
+%OPTDEPENDS%
+lib32-alsa-lib: ALSA audio driver
+lib32-libpulse: PulseAudio audio driver
+lib32-jack: JACK audio driver
+lib32-pipewire: PipeWire audio driver
+lib32-vulkan-driver: vulkan renderer
+lib32-libdecor: Wayland client decorations
+
+%XDATA%
+pkgtype=pkg
+

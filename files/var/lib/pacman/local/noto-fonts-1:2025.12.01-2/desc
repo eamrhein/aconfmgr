@@ -1,0 +1,50 @@
+%NAME%
+noto-fonts
+
+%VERSION%
+1:2025.12.01-2
+
+%BASE%
+noto-fonts
+
+%DESC%
+Google Noto TTF fonts
+
+%URL%
+https://fonts.google.com/noto
+
+%ARCH%
+any
+
+%INSTALLED_DB%
+extra
+
+%BUILDDATE%
+1766229512
+
+%INSTALLDATE%
+1766516584
+
+%PACKAGER%
+Antonio Rojas <arojas@archlinux.org>
+
+%SIZE%
+111909081
+
+%LICENSE%
+OFL-1.1-no-RFN
+
+%VALIDATION%
+pgp
+
+%OPTDEPENDS%
+noto-fonts-cjk: CJK characters
+noto-fonts-emoji: Emoji characters
+noto-fonts-extra: additional variants (condensed, semi-bold, extra-light)
+
+%PROVIDES%
+ttf-font
+
+%XDATA%
+pkgtype=split
+

@@ -1,0 +1,46 @@
+%NAME%
+micro
+
+%VERSION%
+2.0.14-1.1
+
+%BASE%
+micro
+
+%DESC%
+Modern and intuitive terminal-based text editor
+
+%URL%
+https://micro-editor.github.io/
+
+%ARCH%
+x86_64
+
+%INSTALLED_DB%
+cachyos-extra-v3
+
+%BUILDDATE%
+1724851405
+
+%INSTALLDATE%
+1765048867
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+12779234
+
+%LICENSE%
+MIT
+
+%VALIDATION%
+pgp
+
+%OPTDEPENDS%
+wl-clipboard: for copying/pasting text using Wayland
+xclip: for copying/pasting text using X
+
+%XDATA%
+pkgtype=pkg
+

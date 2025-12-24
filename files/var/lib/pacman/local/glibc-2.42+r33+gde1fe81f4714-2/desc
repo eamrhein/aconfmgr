@@ -1,0 +1,55 @@
+%NAME%
+glibc
+
+%VERSION%
+2.42+r33+gde1fe81f4714-2
+
+%BASE%
+glibc
+
+%DESC%
+GNU C Library
+
+%URL%
+https://www.gnu.org/software/libc
+
+%ARCH%
+x86_64_v3
+
+%INSTALLED_DB%
+cachyos-v3
+
+%BUILDDATE%
+1763131209
+
+%INSTALLDATE%
+1765048810
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+52409672
+
+%REASON%
+1
+
+%LICENSE%
+GPL-2.0-or-later
+LGPL-2.1-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+linux-api-headers>=4.10
+tzdata
+filesystem
+
+%OPTDEPENDS%
+gd: for memusagestat
+perl: for mtrace
+
+%XDATA%
+pkgtype=split
+

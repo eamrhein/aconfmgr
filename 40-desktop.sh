@@ -1,0 +1,30 @@
+AddPackage hyprland
+AddPackage uwsm
+AddPackage hypridle
+AddPackage xdg-desktop-portal-hyprland
+AddPackage waybar
+AddPackage mako
+AddPackage fuzzel
+AddPackage wlogout
+AddPackage grim
+AddPackage slurp
+AddPackage wl-clipboard
+AddPackage imv
+AddPackage kitty
+AddPackage pcmanfm
+AddPackage nwg-look
+AddPackage qt5-wayland
+AddPackage xorg-server
+AddPackage xorg-xwayland
+AddPackage xorg-xinit
+AddPackage xorg-xrandr
+AddPackage xorg-xinput
+AddPackage xorg-xkill
+AddPackage xorg-xdpyinfo
+AddPackage xf86-input-libinput
+AddPackage xf86-video-amdgpu
+
+CopyFile /etc/X11/xorg.conf.d/00-keyboard.conf
+CopyFile /etc/sddm.conf
+CopyFile /etc/plymouth/plymouthd.conf
+

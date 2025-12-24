@@ -1,0 +1,55 @@
+%NAME%
+hwdetect
+
+%VERSION%
+2025.08.16.1333-1
+
+%BASE%
+hwdetect
+
+%DESC%
+Hardware detection script with loading modules and mkinitcpio.conf
+
+%URL%
+https://archlinux.org/packages/extra/any/hwdetect/
+
+%ARCH%
+any
+
+%INSTALLED_DB%
+extra
+
+%BUILDDATE%
+1755344084
+
+%INSTALLDATE%
+1765048872
+
+%PACKAGER%
+Tobias Powalowski <tpowa@archlinux.org>
+
+%SIZE%
+15798
+
+%LICENSE%
+GPL-3.0-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+bash
+coreutils
+fd
+gzip
+ripgrep
+sd
+
+%OPTDEPENDS%
+cryptsetup: for encrypt mkinitcpio config support
+lvm2: for lvm2 mkinitcpio config support
+mdadm: for raid mkinitcpio config support
+
+%XDATA%
+pkgtype=pkg
+

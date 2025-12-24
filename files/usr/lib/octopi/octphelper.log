@@ -1,0 +1,3 @@
+12/6/25 1:50 PM: Found PID 6804 for process octopi
+12/6/25 1:50 PM: Path of PID 6804 is /usr/bin/octopi
+12/6/25 1:50 PM: Exec as root: /usr/bin/pacman -R --noconfirm cantarell-fonts python-annotated-types python-jinja python-markupsafe python-orjson python-psutil python-pydantic python-pydantic-core python-shtab python-typing-inspection glances kirigami polkit-qt6 polkit-kde-agent qt6-wayland

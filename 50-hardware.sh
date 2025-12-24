@@ -1,0 +1,11 @@
+AddPackage linux-cachyos
+AddPackage linux-cachyos-headers
+AddPackage linux-cachyos-lts
+AddPackage linux-cachyos-lts-headers
+AddPackage intel-ucode
+AddPackage sof-firmware
+AddPackage fbset
+AddPackage hwdetect
+AddPackage chwd
+AddPackage cpupower
+AddPackage sysfsutils

@@ -1,0 +1,64 @@
+%NAME%
+v4l-utils
+
+%VERSION%
+1.32.0-1.1
+
+%BASE%
+v4l-utils
+
+%DESC%
+Userspace tools and conversion library for Video 4 Linux
+
+%URL%
+https://linuxtv.org/
+
+%ARCH%
+x86_64_v3
+
+%BUILDDATE%
+1760796293
+
+%INSTALLDATE%
+1765048868
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+12421625
+
+%REASON%
+1
+
+%LICENSE%
+LGPL
+
+%VALIDATION%
+pgp
+
+%REPLACES%
+libv4l
+
+%DEPENDS%
+hicolor-icon-theme
+gcc-libs
+libbpf
+libjpeg-turbo
+systemd-libs
+json-c
+
+%OPTDEPENDS%
+qt6-base: for qv4l2 and qvidcap
+qt6-5compat: for qv4l2
+alsa-lib: for qv4l2
+
+%CONFLICTS%
+libv4l
+
+%PROVIDES%
+libv4l=1.32.0
+
+%XDATA%
+pkgtype=pkg
+

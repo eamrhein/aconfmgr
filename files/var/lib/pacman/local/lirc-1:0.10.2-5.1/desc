@@ -1,0 +1,62 @@
+%NAME%
+lirc
+
+%VERSION%
+1:0.10.2-5.1
+
+%BASE%
+lirc
+
+%DESC%
+Linux Infrared Remote Control utilities
+
+%URL%
+https://www.lirc.org/
+
+%ARCH%
+x86_64
+
+%BUILDDATE%
+1734957168
+
+%INSTALLDATE%
+1765048870
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+3926534
+
+%REASON%
+1
+
+%LICENSE%
+GPL
+
+%VALIDATION%
+pgp
+
+%REPLACES%
+lirc-utils
+
+%DEPENDS%
+alsa-lib
+libx11
+libftdi
+libusb-compat
+
+%OPTDEPENDS%
+python: for lirc-setup, irdb-get and pronto2lirc
+python-gobject: for lirc-setup and irdb-get
+python-yaml: for lirc-setup and irdb-get
+
+%CONFLICTS%
+lirc-utils
+
+%PROVIDES%
+lirc-utils
+
+%XDATA%
+pkgtype=pkg
+

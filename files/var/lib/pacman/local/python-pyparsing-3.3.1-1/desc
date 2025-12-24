@@ -1,0 +1,52 @@
+%NAME%
+python-pyparsing
+
+%VERSION%
+3.3.1-1
+
+%BASE%
+python-pyparsing
+
+%DESC%
+General parsing module for Python
+
+%URL%
+https://github.com/pyparsing/pyparsing/
+
+%ARCH%
+any
+
+%INSTALLED_DB%
+extra
+
+%BUILDDATE%
+1766473204
+
+%INSTALLDATE%
+1766516583
+
+%PACKAGER%
+George Rawlinson <grawlinson@archlinux.org>
+
+%SIZE%
+1487564
+
+%REASON%
+1
+
+%LICENSE%
+MIT
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+python
+
+%OPTDEPENDS%
+python-railroad-diagrams: for generating Railroad Diagrams
+python-jinja: for generating Railroad Diagrams
+
+%XDATA%
+pkgtype=pkg
+

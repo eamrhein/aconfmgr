@@ -1,0 +1,13 @@
+AddPackage cachyos-hooks
+AddPackage cachyos-keyring
+AddPackage cachyos-settings
+AddPackage cachyos-micro-settings
+AddPackage cachyos-packageinstaller
+AddPackage cachyos-kernel-manager
+AddPackage cachyos-wallpapers
+AddPackage cachyos-plymouth-bootanimation
+AddPackage cachyos-rate-mirrors
+AddPackage cachyos-mirrorlist
+AddPackage cachyos-v3-mirrorlist
+AddPackage cachyos-v4-mirrorlist
+AddPackage systemd-boot-manager

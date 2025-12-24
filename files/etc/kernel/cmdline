@@ -1,0 +1,1 @@
+quiet splash rw rootflags=subvol=/@ root=UUID=261bc7c9-68d6-4be1-b801-c900f8b8d2a2 resume=UUID=f77d9ac9-d26f-482e-8c22-dbcce35e66f7 splash rw rootflags=subvol=/@ root=UUID=261bc7c9-68d6-4be1-b801-c900f8b8d2a2 resume=UUID=f77d9ac9-d26f-482e-8c22-dbcce35e66f7

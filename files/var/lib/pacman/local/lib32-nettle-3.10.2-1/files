@@ -1,0 +1,13 @@
+%FILES%
+usr/
+usr/lib32/
+usr/lib32/libhogweed.so
+usr/lib32/libhogweed.so.6
+usr/lib32/libhogweed.so.6.11
+usr/lib32/libnettle.so
+usr/lib32/libnettle.so.8
+usr/lib32/libnettle.so.8.11
+usr/lib32/pkgconfig/
+usr/lib32/pkgconfig/hogweed.pc
+usr/lib32/pkgconfig/nettle.pc
+

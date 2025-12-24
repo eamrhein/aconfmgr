@@ -1,0 +1,8 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/stream_out/
+usr/lib/vlc/plugins/stream_out/libstream_out_chromecast_plugin.so
+

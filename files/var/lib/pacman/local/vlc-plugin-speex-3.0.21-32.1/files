@@ -1,0 +1,10 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/audio_filter/
+usr/lib/vlc/plugins/audio_filter/libspeex_resampler_plugin.so
+usr/lib/vlc/plugins/codec/
+usr/lib/vlc/plugins/codec/libspeex_plugin.so
+

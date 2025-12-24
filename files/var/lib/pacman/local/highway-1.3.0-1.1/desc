@@ -1,0 +1,47 @@
+%NAME%
+highway
+
+%VERSION%
+1.3.0-1.1
+
+%BASE%
+highway
+
+%DESC%
+A C++ library that provides portable SIMD/vector intrinsics
+
+%URL%
+https://github.com/google/highway/
+
+%ARCH%
+x86_64_v3
+
+%BUILDDATE%
+1755204994
+
+%INSTALLDATE%
+1765048867
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+9984489
+
+%REASON%
+1
+
+%LICENSE%
+Apache-2.0 AND BSD-3-Clause
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+gcc-libs
+glibc
+gtest
+
+%XDATA%
+pkgtype=pkg
+

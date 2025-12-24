@@ -1,0 +1,62 @@
+%NAME%
+python-fonttools
+
+%VERSION%
+4.61.1-1.1
+
+%BASE%
+python-fonttools
+
+%DESC%
+A library to manipulate font files from Python
+
+%URL%
+https://github.com/fonttools/fonttools
+
+%ARCH%
+x86_64_v3
+
+%INSTALLED_DB%
+cachyos-extra-v3
+
+%BUILDDATE%
+1765576055
+
+%INSTALLDATE%
+1765654808
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+21080531
+
+%REASON%
+1
+
+%LICENSE%
+MIT
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+python
+
+%OPTDEPENDS%
+python-brotli: to compress/decompress WOFF 2.0 web fonts
+python-fs: to read/write UFO source files
+python-lxml: faster backend for XML files reading/writing
+python-lz4: for graphite type tables in ttLib/tables
+python-matplotlib: for visualizing DesignSpaceDocument and resulting VariationModel
+python-pyqt5: for drawing glyphs with Qt’s QPainterPath
+python-reportlab: to drawing glyphs as PNG images
+python-scipy: for finding wrong contour/component order between different masters
+python-sympy: for symbolic font statistics analysis
+python-uharfbuzz: to use the Harfbuzz Repacker for packing GSUB/GPOS tables
+python-unicodedata2: for displaying the Unicode character names when dumping the cmap table with ttx
+python-zopfli: faster backend fom WOFF 1.0 web fonts compression
+
+%XDATA%
+pkgtype=pkg
+

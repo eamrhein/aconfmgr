@@ -1,0 +1,789 @@
+[    11.743] (--) Log file renamed from "/var/log/Xorg.pid-712.log" to "/var/log/Xorg.0.log"
+[    11.744] 
+X.Org X Server 1.21.1.21
+X Protocol Version 11, Revision 0
+[    11.744] Current Operating System: Linux zbox 6.18.0-2-cachyos #1 SMP PREEMPT_DYNAMIC Sat, 06 Dec 2025 07:42:36 +0000 x86_64
+[    11.744] Kernel command line: initrd=\initramfs-linux-cachyos.img root=UUID=261bc7c9-68d6-4be1-b801-c900f8b8d2a2 rw rootflags=subvol=/@ zswap.enabled=0 nowatchdog splash
+[    11.744]  
+[    11.744] Current version of pixman: 0.46.4
+[    11.744] 	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+[    11.744] Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+[    11.744] (==) Log file: "/var/log/Xorg.0.log", Time: Sat Dec  6 14:18:54 2025
+[    11.744] (==) Using config directory: "/etc/X11/xorg.conf.d"
+[    11.744] (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+[    11.744] (==) No Layout section.  Using the first Screen section.
+[    11.744] (==) No screen section available. Using defaults.
+[    11.744] (**) |-->Screen "Default Screen Section" (0)
+[    11.744] (**) |   |-->Monitor "<default monitor>"
+[    11.744] (==) No monitor specified for screen "Default Screen Section".
+	Using a default monitor configuration.
+[    11.745] (**) Allowing byte-swapped clients
+[    11.745] (==) Automatically adding devices
+[    11.745] (==) Automatically enabling devices
+[    11.745] (==) Automatically adding GPU devices
+[    11.745] (==) Automatically binding GPU devices
+[    11.745] (==) Max clients allowed: 256, resource mask: 0x1fffff
+[    11.745] (WW) The directory "/usr/share/fonts/misc" does not exist.
+[    11.745] 	Entry deleted from font path.
+[    11.745] (WW) `fonts.dir' not found (or not valid) in "/usr/share/fonts/TTF".
+[    11.745] 	Entry deleted from font path.
+[    11.745] 	(Run 'mkfontdir' on "/usr/share/fonts/TTF").
+[    11.745] (WW) `fonts.dir' not found (or not valid) in "/usr/share/fonts/OTF".
+[    11.745] 	Entry deleted from font path.
+[    11.745] 	(Run 'mkfontdir' on "/usr/share/fonts/OTF").
+[    11.745] (WW) The directory "/usr/share/fonts/Type1" does not exist.
+[    11.745] 	Entry deleted from font path.
+[    11.745] (WW) The directory "/usr/share/fonts/100dpi" does not exist.
+[    11.745] 	Entry deleted from font path.
+[    11.745] (WW) The directory "/usr/share/fonts/75dpi" does not exist.
+[    11.745] 	Entry deleted from font path.
+[    11.745] (==) FontPath set to:
+	
+[    11.745] (==) ModulePath set to "/usr/lib/xorg/modules"
+[    11.745] (II) The server relies on udev to provide the list of input devices.
+	If no devices become available, reconfigure udev or disable AutoAddDevices.
+[    11.745] (II) Module ABI versions:
+[    11.745] 	X.Org ANSI C Emulation: 0.4
+[    11.745] 	X.Org Video Driver: 25.2
+[    11.745] 	X.Org XInput driver : 24.4
+[    11.745] 	X.Org Server Extension : 10.0
+[    11.745] (++) using VT number 2
+
+[    11.745] (II) systemd-logind: logind integration requires -keeptty and -keeptty was not provided, disabling logind integration
+[    11.746] (II) xfree86: Adding drm device (/dev/dri/card1)
+[    11.746] (II) Platform probe for /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/0000:02:00.0/0000:03:00.0/drm/card1
+[    11.769] (--) PCI:*(3@0:0:0) 1002:73ff:1eae:6505 rev 199, Mem @ 0x4000000000/8589934592, 0x4200000000/268435456, 0x72000000/1048576, I/O @ 0x00003000/256, BIOS @ 0x????????/131072
+[    11.769] (II) LoadModule: "glx"
+[    11.770] (II) Loading /usr/lib/xorg/modules/extensions/libglx.so
+[    11.777] (II) Module glx: vendor="X.Org Foundation"
+[    11.777] 	compiled for 1.21.1.21, module version = 1.0.0
+[    11.777] 	ABI class: X.Org Server Extension, version 10.0
+[    11.777] (II) Applying OutputClass "AMDgpu" to /dev/dri/card1
+[    11.777] 	loading driver: amdgpu
+[    11.777] (==) Matched amdgpu as autoconfigured driver 0
+[    11.777] (==) Matched ati as autoconfigured driver 1
+[    11.777] (==) Matched modesetting as autoconfigured driver 2
+[    11.777] (==) Matched fbdev as autoconfigured driver 3
+[    11.777] (==) Matched vesa as autoconfigured driver 4
+[    11.777] (==) Assigned the driver to the xf86ConfigLayout
+[    11.777] (II) LoadModule: "amdgpu"
+[    11.777] (II) Loading /usr/lib/xorg/modules/drivers/amdgpu_drv.so
+[    11.780] (II) Module amdgpu: vendor="X.Org Foundation"
+[    11.780] 	compiled for 1.21.1.18, module version = 25.0.0
+[    11.780] 	Module class: X.Org Video Driver
+[    11.780] 	ABI class: X.Org Video Driver, version 25.2
+[    11.780] (II) LoadModule: "ati"
+[    11.781] (WW) Warning, couldn't open module ati
+[    11.781] (EE) Failed to load module "ati" (module does not exist, 0)
+[    11.781] (II) LoadModule: "modesetting"
+[    11.781] (II) Loading /usr/lib/xorg/modules/drivers/modesetting_drv.so
+[    11.782] (II) Module modesetting: vendor="X.Org Foundation"
+[    11.782] 	compiled for 1.21.1.21, module version = 1.21.1
+[    11.782] 	Module class: X.Org Video Driver
+[    11.782] 	ABI class: X.Org Video Driver, version 25.2
+[    11.782] (II) LoadModule: "fbdev"
+[    11.782] (WW) Warning, couldn't open module fbdev
+[    11.782] (EE) Failed to load module "fbdev" (module does not exist, 0)
+[    11.782] (II) LoadModule: "vesa"
+[    11.782] (WW) Warning, couldn't open module vesa
+[    11.782] (EE) Failed to load module "vesa" (module does not exist, 0)
+[    11.782] (II) AMDGPU: Driver for AMD Radeon:
+	All GPUs supported by the amdgpu kernel driver
+[    11.782] (II) modesetting: Driver for Modesetting Kernel Drivers: kms
+[    11.821] (WW) Falling back to old probe method for modesetting
+[    11.821] (EE) open /dev/dri/card0: No such file or directory
+[    11.821] (II) AMDGPU(0): Creating default Display subsection in Screen section
+	"Default Screen Section" for depth/fbbpp 24/32
+[    11.821] (==) AMDGPU(0): Depth 24, (--) framebuffer bpp 32
+[    11.821] (II) AMDGPU(0): Pixel depth = 24 bits stored in 4 bytes (32 bpp pixmaps)
+[    11.821] (==) AMDGPU(0): Default visual is TrueColor
+[    11.821] (II) Applying OutputClass "AMDgpu" options to /dev/dri/card1
+[    11.821] (==) AMDGPU(0): RGB weight 888
+[    11.821] (II) AMDGPU(0): Using 8 bits per RGB (8 bit DAC)
+[    11.821] (--) AMDGPU(0): Chipset: "AMD Radeon RX 6600" (ChipID = 0x73ff)
+[    11.821] (II) Loading sub module "fb"
+[    11.821] (II) LoadModule: "fb"
+[    11.821] (II) Module "fb" already built-in
+[    11.821] (II) Loading sub module "dri2"
+[    11.821] (II) LoadModule: "dri2"
+[    11.821] (II) Module "dri2" already built-in
+[    11.916] (II) Loading sub module "glamoregl"
+[    11.916] (II) LoadModule: "glamoregl"
+[    11.916] (II) Loading /usr/lib/xorg/modules/libglamoregl.so
+[    11.919] (II) Module glamoregl: vendor="X.Org Foundation"
+[    11.919] 	compiled for 1.21.1.21, module version = 1.0.1
+[    11.919] 	ABI class: X.Org ANSI C Emulation, version 0.4
+[    11.925] (II) AMDGPU(0): glamor: Using OpenGL 4.6 context.
+[    11.925] (II) AMDGPU(0): glamor X acceleration enabled on AMD Radeon RX 6600 (radeonsi, navi23, LLVM 21.1.6, DRM 3.64, 6.18.0-2-cachyos)
+[    11.925] (II) AMDGPU(0): glamor detected, initialising EGL layer.
+[    11.925] (==) AMDGPU(0): TearFree property default: auto
+[    11.925] (==) AMDGPU(0): VariableRefresh: disabled
+[    11.925] (==) AMDGPU(0): AsyncFlipSecondaries: disabled
+[    11.925] (II) AMDGPU(0): KMS Pageflipping: enabled
+[    11.925] (II) AMDGPU(0): Output DisplayPort-0 has no monitor section
+[    11.925] (II) AMDGPU(0): Output DisplayPort-1 has no monitor section
+[    11.926] (II) AMDGPU(0): Output DisplayPort-2 has no monitor section
+[    11.926] (II) AMDGPU(0): Output HDMI-A-0 has no monitor section
+[    11.983] (II) AMDGPU(0): EDID for output DisplayPort-0
+[    11.983] (II) AMDGPU(0): EDID for output DisplayPort-1
+[    11.986] (II) AMDGPU(0): EDID for output DisplayPort-2
+[    11.986] (II) AMDGPU(0): Manufacturer: MSI  Model: 4cd3  Serial#: 0
+[    11.986] (II) AMDGPU(0): Year: 2023  Week: 0
+[    11.986] (II) AMDGPU(0): EDID Version: 1.4
+[    11.986] (II) AMDGPU(0): Digital Display Input
+[    11.986] (II) AMDGPU(0): 10 bits per channel
+[    11.986] (II) AMDGPU(0): Digital interface is DisplayPort
+[    11.986] (II) AMDGPU(0): Max Image Size [cm]: horiz.: 60  vert.: 34
+[    11.986] (II) AMDGPU(0): Gamma: 2.20
+[    11.986] (II) AMDGPU(0): DPMS capabilities: Off
+[    11.986] (II) AMDGPU(0): Supported color encodings: RGB 4:4:4 YCrCb 4:4:4 YCrCb 4:2:2
+[    11.986] (II) AMDGPU(0): First detailed timing is preferred mode
+[    11.986] (II) AMDGPU(0): Preferred mode is native pixel format and refresh rate
+[    11.986] (II) AMDGPU(0): Display is continuous-frequency
+[    11.986] (II) AMDGPU(0): redX: 0.664 redY: 0.329   greenX: 0.279 greenY: 0.672
+[    11.986] (II) AMDGPU(0): blueX: 0.152 blueY: 0.044   whiteX: 0.313 whiteY: 0.329
+[    11.986] (II) AMDGPU(0): Supported established timings:
+[    11.986] (II) AMDGPU(0): 720x400@70Hz
+[    11.986] (II) AMDGPU(0): 640x480@60Hz
+[    11.986] (II) AMDGPU(0): 640x480@67Hz
+[    11.986] (II) AMDGPU(0): 640x480@72Hz
+[    11.986] (II) AMDGPU(0): 640x480@75Hz
+[    11.986] (II) AMDGPU(0): 800x600@56Hz
+[    11.986] (II) AMDGPU(0): 800x600@60Hz
+[    11.986] (II) AMDGPU(0): 800x600@72Hz
+[    11.986] (II) AMDGPU(0): 800x600@75Hz
+[    11.986] (II) AMDGPU(0): 1024x768@60Hz
+[    11.986] (II) AMDGPU(0): 1024x768@70Hz
+[    11.986] (II) AMDGPU(0): 1024x768@75Hz
+[    11.986] (II) AMDGPU(0): 1280x1024@75Hz
+[    11.986] (II) AMDGPU(0): Manufacturer's mask: 0
+[    11.986] (II) AMDGPU(0): Supported standard timings:
+[    11.986] (II) AMDGPU(0): #0: hsize: 1920  vsize 1080  refresh: 60  vid: 49361
+[    11.986] (II) AMDGPU(0): #1: hsize: 1152  vsize 864  refresh: 75  vid: 20337
+[    11.986] (II) AMDGPU(0): #2: hsize: 1280  vsize 720  refresh: 60  vid: 49281
+[    11.986] (II) AMDGPU(0): #3: hsize: 1280  vsize 960  refresh: 60  vid: 16513
+[    11.986] (II) AMDGPU(0): #4: hsize: 1280  vsize 1024  refresh: 60  vid: 32897
+[    11.986] (II) AMDGPU(0): #5: hsize: 1440  vsize 900  refresh: 60  vid: 149
+[    11.986] (II) AMDGPU(0): #6: hsize: 1680  vsize 1050  refresh: 60  vid: 179
+[    11.986] (II) AMDGPU(0): #7: hsize: 1920  vsize 1080  refresh: 120  vid: 64721
+[    11.986] (II) AMDGPU(0): Supported detailed timing:
+[    11.986] (II) AMDGPU(0): clock: 241.5 MHz   Image Size:  597 x 336 mm
+[    11.986] (II) AMDGPU(0): h_active: 2560  h_sync: 2608  h_sync_end 2640 h_blank_end 2720 h_border: 0
+[    11.986] (II) AMDGPU(0): v_active: 1440  v_sync: 1443  v_sync_end 1448 v_blanking: 1481 v_border: 0
+[    11.986] (II) AMDGPU(0): Supported detailed timing:
+[    11.986] (II) AMDGPU(0): clock: 497.8 MHz   Image Size:  597 x 336 mm
+[    11.986] (II) AMDGPU(0): h_active: 2560  h_sync: 2608  h_sync_end 2640 h_blank_end 2720 h_border: 0
+[    11.986] (II) AMDGPU(0): v_active: 1440  v_sync: 1443  v_sync_end 1448 v_blanking: 1525 v_border: 0
+[    11.986] (II) AMDGPU(0): Ranges: V min: 48 V max: 180 Hz, H min: 285 H max: 285 kHz, PixClock max 785 MHz
+[    11.986] (II) AMDGPU(0): Monitor name: G272QPF E2
+[    11.986] (II) AMDGPU(0): Supported detailed timing:
+[    11.986] (II) AMDGPU(0): clock: 592.2 MHz   Image Size:  597 x 336 mm
+[    11.986] (II) AMDGPU(0): h_active: 2560  h_sync: 2581  h_sync_end 2613 h_blank_end 2666 h_border: 0
+[    11.986] (II) AMDGPU(0): v_active: 1440  v_sync: 1443  v_sync_end 1448 v_blanking: 1543 v_border: 0
+[    11.986] (II) AMDGPU(0): Supported detailed timing:
+[    11.986] (II) AMDGPU(0): clock: 352.6 MHz   Image Size:  597 x 336 mm
+[    11.986] (II) AMDGPU(0): h_active: 2560  h_sync: 2608  h_sync_end 2640 h_blank_end 2720 h_border: 0
+[    11.986] (II) AMDGPU(0): v_active: 1440  v_sync: 1443  v_sync_end 1448 v_blanking: 1525 v_border: 0
+[    11.986] (II) AMDGPU(0): Number of EDID sections to follow: 2
+[    11.986] (II) AMDGPU(0): EDID (in hex):
+[    11.986] (II) AMDGPU(0): 	00ffffffffffff003669d34c00000000
+[    11.986] (II) AMDGPU(0): 	00210104b53c22783b1815aa5447ac27
+[    11.986] (II) AMDGPU(0): 	0b5054bfcf00d1c0714f81c081408180
+[    11.986] (II) AMDGPU(0): 	9500b300d1fc565e00a0a0a029503020
+[    11.986] (II) AMDGPU(0): 	350055502100001a6fc200a0a0a05550
+[    11.986] (II) AMDGPU(0): 	3020350055502100001a000000fd0c30
+[    11.986] (II) AMDGPU(0): 	b41e1e4e010a202020202020000000fc
+[    11.986] (II) AMDGPU(0): 	00473237325150462045320a202002fa
+[    11.986] (II) AMDGPU(0): 	02033171480413904c3f031201230917
+[    11.986] (II) AMDGPU(0): 	0783010000e200c06d1a0000020130b4
+[    11.986] (II) AMDGPU(0): 	000000000000e305e301e60607015353
+[    11.986] (II) AMDGPU(0): 	1c59e7006aa0a0675015203500555021
+[    11.986] (II) AMDGPU(0): 	00001eba8900a0a0a055503020350055
+[    11.986] (II) AMDGPU(0): 	502100001e0000000000000000000000
+[    11.986] (II) AMDGPU(0): 	00000000000000000000000000000000
+[    11.986] (II) AMDGPU(0): 	00000000000000000000000000000049
+[    11.986] (II) AMDGPU(0): 	701279030003012825010104ff096300
+[    11.986] (II) AMDGPU(0): 	14801f009f053b000a00070047170104
+[    11.986] (II) AMDGPU(0): 	ff0957002f801f009f053b0002000400
+[    11.986] (II) AMDGPU(0): 	00000000000000000000000000000000
+[    11.986] (II) AMDGPU(0): 	00000000000000000000000000000000
+[    11.986] (II) AMDGPU(0): 	00000000000000000000000000000000
+[    11.986] (II) AMDGPU(0): 	00000000000000000000000000000000
+[    11.986] (II) AMDGPU(0): 	00000000000000000000000000009890
+[    11.986] (II) AMDGPU(0): Printing probed modes for output DisplayPort-2
+[    11.986] (II) AMDGPU(0): Modeline "2560x1440"x60.0  241.50  2560 2608 2640 2720  1440 1443 1448 1481 +hsync -vsync (88.8 kHz eP)
+[    11.986] (II) AMDGPU(0): Modeline "2560x1440"x180.0  714.96  2560 2608 2640 2648  1440 1443 1448 1500 +hsync -vsync (270.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "2560x1440"x165.0  658.30  2560 2581 2613 2660  1440 1451 1459 1500 +hsync -vsync (247.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "2560x1440"x144.0  592.25  2560 2581 2613 2666  1440 1443 1448 1543 +hsync +vsync (222.1 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "2560x1440"x120.0  497.75  2560 2608 2640 2720  1440 1443 1448 1525 +hsync -vsync (183.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "2560x1440"x85.0  352.58  2560 2608 2640 2720  1440 1443 1448 1525 +hsync +vsync (129.6 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1920x1080"x120.0  369.61  1920 2080 2288 2656  1080 1083 1088 1160 -hsync +vsync (139.2 kHz)
+[    11.986] (II) AMDGPU(0): Modeline "1920x1080"x120.0  297.00  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (135.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1920x1080"x119.9  296.70  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (134.9 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1920x1080"x60.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 -hsync -vsync (67.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1920x1080"x60.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1920x1080"x59.9  148.35  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.4 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1680x1050"x60.0  146.25  1680 1784 1960 2240  1050 1053 1059 1089 -hsync +vsync (65.3 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1280x1024"x75.0  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (80.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1280x1024"x60.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1440x900"x59.9  106.50  1440 1520 1672 1904  900 903 909 934 -hsync +vsync (55.9 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1280x960"x60.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1152x864"x75.0  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1280x720"x60.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1280x720"x50.0   74.25  1280 1720 1760 1980  720 725 730 750 +hsync +vsync (37.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1280x720"x59.9   74.18  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1024x768"x75.0   78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1024x768"x70.1   75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "1024x768"x60.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "800x600"x72.2   50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.1 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "800x600"x75.0   49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.9 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "800x600"x60.3   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "800x600"x56.2   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "720x576"x50.0   27.00  720 732 796 864  576 581 586 625 -hsync -vsync (31.2 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "720x480"x60.0   27.03  720 736 798 858  480 489 495 525 -hsync -vsync (31.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "720x480"x59.9   27.00  720 736 798 858  480 489 495 525 -hsync -vsync (31.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "640x480"x75.0   31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "640x480"x72.8   31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.9 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "640x480"x66.7   30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.0 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "640x480"x60.0   25.20  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "640x480"x59.9   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    11.986] (II) AMDGPU(0): Modeline "720x400"x70.1   28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.5 kHz e)
+[    11.986] (II) AMDGPU(0): EDID for output HDMI-A-0
+[    11.986] (II) AMDGPU(0): Output DisplayPort-0 disconnected
+[    11.986] (II) AMDGPU(0): Output DisplayPort-1 disconnected
+[    11.986] (II) AMDGPU(0): Output DisplayPort-2 connected
+[    11.986] (II) AMDGPU(0): Output HDMI-A-0 disconnected
+[    11.986] (II) AMDGPU(0): Using exact sizes for initial modes
+[    11.986] (II) AMDGPU(0): Output DisplayPort-2 using initial mode 2560x1440 +0+0
+[    11.986] (II) AMDGPU(0): mem size init: gart size :1ed81a000 vram size: s:1fca37000 visible:1fca37000
+[    11.986] (==) AMDGPU(0): DPI set to (96, 96)
+[    11.986] (==) AMDGPU(0): Using gamma correction (1.0, 1.0, 1.0)
+[    11.986] (II) Loading sub module "ramdac"
+[    11.986] (II) LoadModule: "ramdac"
+[    11.986] (II) Module "ramdac" already built-in
+[    11.987] (II) UnloadModule: "modesetting"
+[    11.987] (II) Unloading modesetting
+[    11.987] (II) AMDGPU(0): [DRI2] Setup complete
+[    11.987] (II) AMDGPU(0): [DRI2]   DRI driver: radeonsi
+[    11.987] (II) AMDGPU(0): [DRI2]   VDPAU driver: radeonsi
+[    11.987] (II) AMDGPU(0): Front buffer pitch: 10240 bytes
+[    11.987] (II) AMDGPU(0): SYNC extension fences enabled
+[    11.987] (II) AMDGPU(0): Present extension enabled
+[    11.987] (==) AMDGPU(0): DRI3 enabled
+[    11.987] (==) AMDGPU(0): Backing store enabled
+[    11.987] (II) AMDGPU(0): Direct rendering enabled
+[    11.992] (II) AMDGPU(0): Use GLAMOR acceleration.
+[    11.992] (II) AMDGPU(0): Acceleration enabled
+[    11.992] (==) AMDGPU(0): DPMS enabled
+[    11.992] (==) AMDGPU(0): Silken mouse enabled
+[    11.992] (II) AMDGPU(0): Set up textured video (glamor)
+[    12.017] (WW) AMDGPU(0): Option "HotplugDriver" is not used
+[    12.017] (II) Initializing extension Generic Event Extension
+[    12.017] (II) Initializing extension SHAPE
+[    12.017] (II) Initializing extension MIT-SHM
+[    12.017] (II) Initializing extension XInputExtension
+[    12.017] (II) Initializing extension XTEST
+[    12.017] (II) Initializing extension BIG-REQUESTS
+[    12.017] (II) Initializing extension SYNC
+[    12.017] (II) Initializing extension XKEYBOARD
+[    12.017] (II) Initializing extension XC-MISC
+[    12.018] (II) Initializing extension SECURITY
+[    12.018] (II) Initializing extension XFIXES
+[    12.018] (II) Initializing extension RENDER
+[    12.018] (II) Initializing extension RANDR
+[    12.018] (II) Initializing extension COMPOSITE
+[    12.018] (II) Initializing extension DAMAGE
+[    12.018] (II) Initializing extension MIT-SCREEN-SAVER
+[    12.018] (II) Initializing extension DOUBLE-BUFFER
+[    12.019] (II) Initializing extension RECORD
+[    12.019] (II) Initializing extension DPMS
+[    12.019] (II) Initializing extension Present
+[    12.019] (II) Initializing extension DRI3
+[    12.019] (II) Initializing extension X-Resource
+[    12.019] (II) Initializing extension XVideo
+[    12.019] (II) Initializing extension XVideo-MotionCompensation
+[    12.019] (II) Initializing extension GLX
+[    12.026] (II) AIGLX: Loaded and initialized radeonsi
+[    12.026] (II) GLX: Initialized DRI2 GL provider for screen 0
+[    12.026] (II) Initializing extension XFree86-VidModeExtension
+[    12.026] (II) Initializing extension XFree86-DGA
+[    12.026] (II) Initializing extension XFree86-DRI
+[    12.026] (II) Initializing extension DRI2
+[    12.026] (II) AMDGPU(0): Setting screen physical size to 677 x 381
+[    12.124] (II) config/udev: Adding input device Power Button (/dev/input/event2)
+[    12.124] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[    12.124] (**) Power Button: Applying InputClass "system-keyboard"
+[    12.124] (II) LoadModule: "libinput"
+[    12.124] (II) Loading /usr/lib/xorg/modules/input/libinput_drv.so
+[    12.128] (II) Module libinput: vendor="X.Org Foundation"
+[    12.128] 	compiled for 1.21.1.13, module version = 1.5.0
+[    12.128] 	Module class: X.Org XInput Driver
+[    12.128] 	ABI class: X.Org XInput driver, version 24.4
+[    12.128] (II) Using input driver 'libinput' for 'Power Button'
+[    12.128] (**) Power Button: always reports core events
+[    12.128] (**) Option "Device" "/dev/input/event2"
+[    12.130] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[    12.130] (II) event2  - Power Button: device is a keyboard
+[    12.130] (II) event2  - Power Button: device removed
+[    12.130] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXPWRBN:00/input/input2/event2"
+[    12.130] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 6)
+[    12.130] (**) Option "xkb_layout" "us"
+[    12.130] (WW) Option "xkb_variant" requires a string value
+[    12.130] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[    12.130] (II) event2  - Power Button: device is a keyboard
+[    12.131] (II) config/udev: Adding input device Power Button (/dev/input/event1)
+[    12.131] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[    12.131] (**) Power Button: Applying InputClass "system-keyboard"
+[    12.131] (II) Using input driver 'libinput' for 'Power Button'
+[    12.131] (**) Power Button: always reports core events
+[    12.131] (**) Option "Device" "/dev/input/event1"
+[    12.131] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[    12.131] (II) event1  - Power Button: device is a keyboard
+[    12.131] (II) event1  - Power Button: device removed
+[    12.131] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0C:00/input/input1/event1"
+[    12.131] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 7)
+[    12.131] (**) Option "xkb_layout" "us"
+[    12.131] (WW) Option "xkb_variant" requires a string value
+[    12.131] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[    12.131] (II) event1  - Power Button: device is a keyboard
+[    12.132] (II) config/udev: Adding input device Sleep Button (/dev/input/event0)
+[    12.132] (**) Sleep Button: Applying InputClass "libinput keyboard catchall"
+[    12.132] (**) Sleep Button: Applying InputClass "system-keyboard"
+[    12.132] (II) Using input driver 'libinput' for 'Sleep Button'
+[    12.132] (**) Sleep Button: always reports core events
+[    12.132] (**) Option "Device" "/dev/input/event0"
+[    12.132] (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+[    12.132] (II) event0  - Sleep Button: device is a keyboard
+[    12.132] (II) event0  - Sleep Button: device removed
+[    12.132] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0E:00/input/input0/event0"
+[    12.132] (II) XINPUT: Adding extended input device "Sleep Button" (type: KEYBOARD, id 8)
+[    12.132] (**) Option "xkb_layout" "us"
+[    12.132] (WW) Option "xkb_variant" requires a string value
+[    12.132] (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+[    12.132] (II) event0  - Sleep Button: device is a keyboard
+[    12.133] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=3 (/dev/input/event10)
+[    12.133] (II) No input driver specified, ignoring this device.
+[    12.133] (II) This device may have been added with another device file.
+[    12.133] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=7 (/dev/input/event11)
+[    12.133] (II) No input driver specified, ignoring this device.
+[    12.133] (II) This device may have been added with another device file.
+[    12.133] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=8 (/dev/input/event12)
+[    12.133] (II) No input driver specified, ignoring this device.
+[    12.133] (II) This device may have been added with another device file.
+[    12.133] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=9 (/dev/input/event13)
+[    12.133] (II) No input driver specified, ignoring this device.
+[    12.133] (II) This device may have been added with another device file.
+[    12.134] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=10 (/dev/input/event14)
+[    12.134] (II) No input driver specified, ignoring this device.
+[    12.134] (II) This device may have been added with another device file.
+[    12.134] (II) config/udev: Adding input device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard (/dev/input/event6)
+[    12.134] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "libinput keyboard catchall"
+[    12.134] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "system-keyboard"
+[    12.134] (II) Using input driver 'libinput' for 'Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard'
+[    12.134] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: always reports core events
+[    12.134] (**) Option "Device" "/dev/input/event6"
+[    12.135] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: is tagged by udev as: Keyboard
+[    12.135] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device is a keyboard
+[    12.135] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device removed
+[    12.135] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: needs a virtual subdevice
+[    12.135] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2.3/1-2.3:1.0/0003:1B1C:1BFF.0006/input/input6/event6"
+[    12.135] (II) XINPUT: Adding extended input device "Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard" (type: MOUSE, id 9)
+[    12.135] (**) Option "AccelerationScheme" "none"
+[    12.135] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) selected scheme none/0
+[    12.135] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) acceleration factor: 2.000
+[    12.135] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) acceleration threshold: 4
+[    12.136] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: is tagged by udev as: Keyboard
+[    12.136] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device is a keyboard
+[    12.136] (II) config/udev: Adding input device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard (/dev/input/event8)
+[    12.136] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "libinput pointer catchall"
+[    12.136] (II) Using input driver 'libinput' for 'Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard'
+[    12.136] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: always reports core events
+[    12.136] (**) Option "Device" "/dev/input/event8"
+[    12.190] (II) event8  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: is tagged by udev as: Mouse
+[    12.190] (II) event8  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device is a pointer
+[    12.191] (II) event8  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device removed
+[    12.202] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Step value 0 was provided, libinput Fallback acceleration function is used.
+[    12.202] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Step value 0 was provided, libinput Fallback acceleration function is used.
+[    12.202] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Step value 0 was provided, libinput Fallback acceleration function is used.
+[    12.202] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2.3/1-2.3:1.3/0003:1B1C:1BFF.000A/input/input8/event8"
+[    12.202] (II) XINPUT: Adding extended input device "Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard" (type: MOUSE, id 10)
+[    12.202] (**) Option "AccelerationScheme" "none"
+[    12.202] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) selected scheme none/0
+[    12.202] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) acceleration factor: 2.000
+[    12.202] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) acceleration threshold: 4
+[    12.257] (II) event8  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: is tagged by udev as: Mouse
+[    12.257] (II) event8  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device is a pointer
+[    12.259] (II) config/udev: Adding input device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard (/dev/input/js2)
+[    12.259] (II) No input driver specified, ignoring this device.
+[    12.259] (II) This device may have been added with another device file.
+[    12.259] (II) config/udev: Adding input device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard (/dev/input/mouse1)
+[    12.259] (II) No input driver specified, ignoring this device.
+[    12.259] (II) This device may have been added with another device file.
+[    12.259] (II) config/udev: Adding input device Corsair CORSAIR KATAR PRO Gaming Mouse (/dev/input/event3)
+[    12.259] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: Applying InputClass "libinput pointer catchall"
+[    12.259] (II) Using input driver 'libinput' for 'Corsair CORSAIR KATAR PRO Gaming Mouse'
+[    12.259] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: always reports core events
+[    12.259] (**) Option "Device" "/dev/input/event3"
+[    12.313] (II) event3  - Corsair CORSAIR KATAR PRO Gaming Mouse: is tagged by udev as: Mouse
+[    12.314] (II) event3  - Corsair CORSAIR KATAR PRO Gaming Mouse: device is a pointer
+[    12.314] (II) event3  - Corsair CORSAIR KATAR PRO Gaming Mouse: device removed
+[    12.323] (II) libinput: Corsair CORSAIR KATAR PRO Gaming Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[    12.323] (II) libinput: Corsair CORSAIR KATAR PRO Gaming Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[    12.323] (II) libinput: Corsair CORSAIR KATAR PRO Gaming Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[    12.323] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-3/1-3:1.0/0003:1B1C:1B93.0001/input/input3/event3"
+[    12.323] (II) XINPUT: Adding extended input device "Corsair CORSAIR KATAR PRO Gaming Mouse" (type: MOUSE, id 11)
+[    12.323] (**) Option "AccelerationScheme" "none"
+[    12.323] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: (accel) selected scheme none/0
+[    12.323] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: (accel) acceleration factor: 2.000
+[    12.323] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: (accel) acceleration threshold: 4
+[    12.377] (II) event3  - Corsair CORSAIR KATAR PRO Gaming Mouse: is tagged by udev as: Mouse
+[    12.378] (II) event3  - Corsair CORSAIR KATAR PRO Gaming Mouse: device is a pointer
+[    12.380] (II) config/udev: Adding input device Corsair CORSAIR KATAR PRO Gaming Mouse (/dev/input/js0)
+[    12.380] (II) No input driver specified, ignoring this device.
+[    12.380] (II) This device may have been added with another device file.
+[    12.381] (II) config/udev: Adding input device Corsair CORSAIR KATAR PRO Gaming Mouse (/dev/input/mouse0)
+[    12.381] (II) No input driver specified, ignoring this device.
+[    12.381] (II) This device may have been added with another device file.
+[    12.383] (II) config/udev: Adding input device Corsair CORSAIR KATAR PRO Gaming Mouse (/dev/input/event4)
+[    12.383] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: Applying InputClass "libinput keyboard catchall"
+[    12.383] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: Applying InputClass "system-keyboard"
+[    12.383] (II) Using input driver 'libinput' for 'Corsair CORSAIR KATAR PRO Gaming Mouse'
+[    12.383] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: always reports core events
+[    12.383] (**) Option "Device" "/dev/input/event4"
+[    12.386] (II) event4  - Corsair CORSAIR KATAR PRO Gaming Mouse: is tagged by udev as: Keyboard
+[    12.386] (II) event4  - Corsair CORSAIR KATAR PRO Gaming Mouse: device is a keyboard
+[    12.387] (II) event4  - Corsair CORSAIR KATAR PRO Gaming Mouse: device removed
+[    12.387] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-3/1-3:1.3/0003:1B1C:1B93.0004/input/input4/event4"
+[    12.387] (II) XINPUT: Adding extended input device "Corsair CORSAIR KATAR PRO Gaming Mouse" (type: KEYBOARD, id 12)
+[    12.387] (**) Option "xkb_layout" "us"
+[    12.387] (WW) Option "xkb_variant" requires a string value
+[    12.390] (II) event4  - Corsair CORSAIR KATAR PRO Gaming Mouse: is tagged by udev as: Keyboard
+[    12.390] (II) event4  - Corsair CORSAIR KATAR PRO Gaming Mouse: device is a keyboard
+[    12.391] (II) config/udev: Adding input device Yoyodyne Consulting UAC1 DAC (/dev/input/event5)
+[    12.391] (**) Yoyodyne Consulting UAC1 DAC: Applying InputClass "libinput keyboard catchall"
+[    12.391] (**) Yoyodyne Consulting UAC1 DAC: Applying InputClass "system-keyboard"
+[    12.391] (II) Using input driver 'libinput' for 'Yoyodyne Consulting UAC1 DAC'
+[    12.391] (**) Yoyodyne Consulting UAC1 DAC: always reports core events
+[    12.391] (**) Option "Device" "/dev/input/event5"
+[    12.393] (II) event5  - Yoyodyne Consulting UAC1 DAC: is tagged by udev as: Keyboard
+[    12.393] (II) event5  - Yoyodyne Consulting UAC1 DAC: device is a keyboard
+[    12.393] (II) event5  - Yoyodyne Consulting UAC1 DAC: device removed
+[    12.409] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4:1.0/0003:1852:5110.0005/input/input5/event5"
+[    12.409] (II) XINPUT: Adding extended input device "Yoyodyne Consulting UAC1 DAC" (type: KEYBOARD, id 13)
+[    12.409] (**) Option "xkb_layout" "us"
+[    12.409] (WW) Option "xkb_variant" requires a string value
+[    12.412] (II) event5  - Yoyodyne Consulting UAC1 DAC: is tagged by udev as: Keyboard
+[    12.412] (II) event5  - Yoyodyne Consulting UAC1 DAC: device is a keyboard
+[    12.414] (II) config/udev: Adding input device HDA Intel PCH Rear Mic (/dev/input/event15)
+[    12.414] (II) No input driver specified, ignoring this device.
+[    12.414] (II) This device may have been added with another device file.
+[    12.415] (II) config/udev: Adding input device HDA Intel PCH Front Mic (/dev/input/event16)
+[    12.415] (II) No input driver specified, ignoring this device.
+[    12.415] (II) This device may have been added with another device file.
+[    12.415] (II) config/udev: Adding input device HDA Intel PCH Line (/dev/input/event17)
+[    12.415] (II) No input driver specified, ignoring this device.
+[    12.415] (II) This device may have been added with another device file.
+[    12.416] (II) config/udev: Adding input device HDA Intel PCH Line Out (/dev/input/event18)
+[    12.416] (II) No input driver specified, ignoring this device.
+[    12.416] (II) This device may have been added with another device file.
+[    12.417] (II) config/udev: Adding input device HDA Intel PCH Front Headphone (/dev/input/event19)
+[    12.417] (II) No input driver specified, ignoring this device.
+[    12.417] (II) This device may have been added with another device file.
+[    12.417] (II) config/udev: Adding input device PC Speaker (/dev/input/event9)
+[    12.418] (II) No input driver specified, ignoring this device.
+[    12.418] (II) This device may have been added with another device file.
+[    12.424] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "libinput keyboard catchall"
+[    12.424] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "system-keyboard"
+[    12.424] (II) Using input driver 'libinput' for 'Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard'
+[    12.424] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: always reports core events
+[    12.424] (**) Option "Device" "/dev/input/event6"
+[    12.424] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: is a virtual subdevice
+[    12.424] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2.3/1-2.3:1.0/0003:1B1C:1BFF.0006/input/input6/event6"
+[    12.424] (II) XINPUT: Adding extended input device "Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard" (type: KEYBOARD, id 14)
+[    12.424] (**) Option "xkb_layout" "us"
+[    12.424] (WW) Option "xkb_variant" requires a string value
+[    12.503] (II) AMDGPU(0): EDID vendor "MSI", prod id 19667
+[    12.503] (II) AMDGPU(0): Using EDID range info for horizontal sync
+[    12.503] (II) AMDGPU(0): Using EDID range info for vertical refresh
+[    12.503] (II) AMDGPU(0): Printing DDC gathered Modelines:
+[    12.503] (II) AMDGPU(0): Modeline "2560x1440"x0.0  241.50  2560 2608 2640 2720  1440 1443 1448 1481 +hsync -vsync (88.8 kHz eP)
+[    12.503] (II) AMDGPU(0): Modeline "2560x1440"x0.0  497.75  2560 2608 2640 2720  1440 1443 1448 1525 +hsync -vsync (183.0 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "2560x1440"x0.0  592.25  2560 2581 2613 2666  1440 1443 1448 1543 +hsync +vsync (222.1 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "2560x1440"x0.0  352.58  2560 2608 2640 2720  1440 1443 1448 1525 +hsync +vsync (129.6 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1720 1760 1980  720 725 730 750 +hsync +vsync (37.5 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1920x1080"x0.0  297.00  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (135.0 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "720x480"x0.0   27.00  720 736 798 858  480 489 495 525 -hsync -vsync (31.5 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "720x576"x0.0   27.00  720 732 796 864  576 581 586 625 -hsync -vsync (31.2 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "640x480"x0.0   31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.5 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "640x480"x0.0   31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.9 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "640x480"x0.0   30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.0 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "720x400"x0.0   28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.5 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1280x1024"x0.0  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (80.0 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1024x768"x0.0   78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.0 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1024x768"x0.0   75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.5 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "800x600"x0.0   49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.9 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "800x600"x0.0   50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.1 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1152x864"x0.0  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.5 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1280x960"x0.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1280x1024"x0.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1440x900"x0.0  106.50  1440 1520 1672 1904  900 903 909 934 -hsync +vsync (55.9 kHz e)
+[    12.503] (II) AMDGPU(0): Modeline "1680x1050"x0.0  146.25  1680 1784 1960 2240  1050 1053 1059 1089 -hsync +vsync (65.3 kHz e)
+[    16.643] (WW) AMDGPU(0): flip queue failed: Invalid argument
+[    16.643] (WW) AMDGPU(0): Page flip failed: Invalid argument
+[    16.700] (II) AMDGPU(0): EDID vendor "MSI", prod id 19667
+[    16.700] (II) AMDGPU(0): Using hsync ranges from config file
+[    16.700] (II) AMDGPU(0): Using vrefresh ranges from config file
+[    16.700] (II) AMDGPU(0): Printing DDC gathered Modelines:
+[    16.700] (II) AMDGPU(0): Modeline "2560x1440"x0.0  241.50  2560 2608 2640 2720  1440 1443 1448 1481 +hsync -vsync (88.8 kHz eP)
+[    16.700] (II) AMDGPU(0): Modeline "2560x1440"x0.0  497.75  2560 2608 2640 2720  1440 1443 1448 1525 +hsync -vsync (183.0 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "2560x1440"x0.0  592.25  2560 2581 2613 2666  1440 1443 1448 1543 +hsync +vsync (222.1 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "2560x1440"x0.0  352.58  2560 2608 2640 2720  1440 1443 1448 1525 +hsync +vsync (129.6 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1720 1760 1980  720 725 730 750 +hsync +vsync (37.5 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "1920x1080"x0.0  297.00  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (135.0 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "720x480"x0.0   27.00  720 736 798 858  480 489 495 525 -hsync -vsync (31.5 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "720x576"x0.0   27.00  720 732 796 864  576 581 586 625 -hsync -vsync (31.2 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "640x480"x0.0   31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.5 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "640x480"x0.0   31.50  640 664 704 832  480 489 492 520 -hsync -vsync (37.9 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "640x480"x0.0   30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.0 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "720x400"x0.0   28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.5 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "1280x1024"x0.0  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (80.0 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "1024x768"x0.0   78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.0 kHz e)
+[    16.700] (II) AMDGPU(0): Modeline "1024x768"x0.0   75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.5 kHz e)
+[    16.701] (II) AMDGPU(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[    16.701] (II) AMDGPU(0): Modeline "800x600"x0.0   49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.9 kHz e)
+[    16.701] (II) AMDGPU(0): Modeline "800x600"x0.0   50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.1 kHz e)
+[    16.701] (II) AMDGPU(0): Modeline "1152x864"x0.0  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.5 kHz e)
+[    16.701] (II) AMDGPU(0): Modeline "1280x960"x0.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+[    16.701] (II) AMDGPU(0): Modeline "1280x1024"x0.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+[    16.701] (II) AMDGPU(0): Modeline "1440x900"x0.0  106.50  1440 1520 1672 1904  900 903 909 934 -hsync +vsync (55.9 kHz e)
+[    16.701] (II) AMDGPU(0): Modeline "1680x1050"x0.0  146.25  1680 1784 1960 2240  1050 1053 1059 1089 -hsync +vsync (65.3 kHz e)
+[    16.783] (II) event2  - Power Button: device removed
+[    16.783] (II) event1  - Power Button: device removed
+[    16.783] (II) event0  - Sleep Button: device removed
+[    16.783] (II) event8  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device removed
+[    16.797] (II) event3  - Corsair CORSAIR KATAR PRO Gaming Mouse: device removed
+[    16.806] (II) event4  - Corsair CORSAIR KATAR PRO Gaming Mouse: device removed
+[    16.806] (II) event5  - Yoyodyne Consulting UAC1 DAC: device removed
+[    16.818] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device removed
+[    16.818] (II) AIGLX: Suspending AIGLX clients for VT switch
+[   483.916] (II) config/udev: removing device Power Button
+[   483.916] (II) UnloadModule: "libinput"
+[   483.916] (II) config/udev: Adding input device Power Button (/dev/input/event2)
+[   483.916] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[   483.916] (**) Power Button: Applying InputClass "system-keyboard"
+[   483.916] (II) Using input driver 'libinput' for 'Power Button'
+[   483.916] (**) Power Button: always reports core events
+[   483.916] (**) Option "Device" "/dev/input/event2"
+[   483.917] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[   483.917] (II) event2  - Power Button: device is a keyboard
+[   483.917] (II) event2  - Power Button: device removed
+[   483.917] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXPWRBN:00/input/input2/event2"
+[   483.917] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 6)
+[   483.917] (**) Option "xkb_layout" "us"
+[   483.917] (WW) Option "xkb_variant" requires a string value
+[   483.951] (II) config/udev: removing device Power Button
+[   483.951] (II) UnloadModule: "libinput"
+[   483.951] (II) config/udev: Adding input device Power Button (/dev/input/event1)
+[   483.951] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[   483.951] (**) Power Button: Applying InputClass "system-keyboard"
+[   483.951] (II) Using input driver 'libinput' for 'Power Button'
+[   483.951] (**) Power Button: always reports core events
+[   483.952] (**) Option "Device" "/dev/input/event1"
+[   483.952] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[   483.952] (II) event1  - Power Button: device is a keyboard
+[   483.952] (II) event1  - Power Button: device removed
+[   483.952] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0C:00/input/input1/event1"
+[   483.952] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 7)
+[   483.952] (**) Option "xkb_layout" "us"
+[   483.952] (WW) Option "xkb_variant" requires a string value
+[   483.974] (II) config/udev: removing device Sleep Button
+[   483.974] (II) UnloadModule: "libinput"
+[   483.974] (II) config/udev: Adding input device Sleep Button (/dev/input/event0)
+[   483.974] (**) Sleep Button: Applying InputClass "libinput keyboard catchall"
+[   483.974] (**) Sleep Button: Applying InputClass "system-keyboard"
+[   483.974] (II) Using input driver 'libinput' for 'Sleep Button'
+[   483.974] (**) Sleep Button: always reports core events
+[   483.974] (**) Option "Device" "/dev/input/event0"
+[   483.975] (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+[   483.975] (II) event0  - Sleep Button: device is a keyboard
+[   483.975] (II) event0  - Sleep Button: device removed
+[   483.975] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0E:00/input/input0/event0"
+[   483.975] (II) XINPUT: Adding extended input device "Sleep Button" (type: KEYBOARD, id 8)
+[   483.975] (**) Option "xkb_layout" "us"
+[   483.975] (WW) Option "xkb_variant" requires a string value
+[   483.978] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=10 (/dev/input/event14)
+[   483.978] (II) No input driver specified, ignoring this device.
+[   483.978] (II) This device may have been added with another device file.
+[   483.979] (II) config/udev: Adding input device ASRock LED Controller (/dev/input/js1)
+[   483.979] (**) ASRock LED Controller: Applying InputClass "system-keyboard"
+[   483.979] (II) No input driver specified, ignoring this device.
+[   483.979] (II) This device may have been added with another device file.
+[   483.985] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=8 (/dev/input/event12)
+[   483.985] (II) No input driver specified, ignoring this device.
+[   483.985] (II) This device may have been added with another device file.
+[   483.990] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=3 (/dev/input/event10)
+[   483.990] (II) No input driver specified, ignoring this device.
+[   483.990] (II) This device may have been added with another device file.
+[   483.995] (II) config/udev: Adding input device ASRock LED Controller (/dev/input/event7)
+[   483.995] (**) ASRock LED Controller: Applying InputClass "libinput keyboard catchall"
+[   483.995] (**) ASRock LED Controller: Applying InputClass "system-keyboard"
+[   483.995] (II) Using input driver 'libinput' for 'ASRock LED Controller'
+[   483.995] (**) ASRock LED Controller: always reports core events
+[   483.995] (**) Option "Device" "/dev/input/event7"
+[   484.058] (II) event7  - ASRock LED Controller: not tagged as supported input device
+[   484.063] (II) event7  - not using input device '/dev/input/event7'.
+[   484.063] (EE) libinput: ASRock LED Controller: Failed to create a device for /dev/input/event7
+[   484.063] (EE) PreInit returned 2 for "ASRock LED Controller"
+[   484.063] (II) UnloadModule: "libinput"
+[   484.063] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=7 (/dev/input/event11)
+[   484.063] (II) No input driver specified, ignoring this device.
+[   484.063] (II) This device may have been added with another device file.
+[   484.063] (II) config/udev: removing device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard
+[   484.063] (II) UnloadModule: "libinput"
+[   484.063] (II) config/udev: removing device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard
+[   484.063] (II) UnloadModule: "libinput"
+[   484.064] (II) config/udev: Adding input device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard (/dev/input/event6)
+[   484.064] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "libinput keyboard catchall"
+[   484.064] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "system-keyboard"
+[   484.064] (II) Using input driver 'libinput' for 'Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard'
+[   484.064] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: always reports core events
+[   484.064] (**) Option "Device" "/dev/input/event6"
+[   484.064] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: is tagged by udev as: Keyboard
+[   484.069] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device is a keyboard
+[   484.073] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device removed
+[   484.073] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: needs a virtual subdevice
+[   484.073] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2.3/1-2.3:1.0/0003:1B1C:1BFF.0006/input/input6/event6"
+[   484.073] (II) XINPUT: Adding extended input device "Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard" (type: MOUSE, id 9)
+[   484.073] (**) Option "AccelerationScheme" "none"
+[   484.073] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) selected scheme none/0
+[   484.073] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) acceleration factor: 2.000
+[   484.073] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) acceleration threshold: 4
+[   484.073] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "libinput keyboard catchall"
+[   484.073] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "system-keyboard"
+[   484.073] (II) Using input driver 'libinput' for 'Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard'
+[   484.073] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: always reports core events
+[   484.073] (**) Option "Device" "/dev/input/event6"
+[   484.073] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: is a virtual subdevice
+[   484.073] (EE) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Parent device not available
+[   484.074] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: is tagged by udev as: Keyboard
+[   484.074] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device is a keyboard
+[   484.074] (II) event6  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device removed
+[   484.074] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2.3/1-2.3:1.0/0003:1B1C:1BFF.0006/input/input6/event6"
+[   484.074] (II) XINPUT: Adding extended input device "Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard" (type: KEYBOARD, id 14)
+[   484.074] (**) Option "xkb_layout" "us"
+[   484.074] (WW) Option "xkb_variant" requires a string value
+[   484.075] (II) config/udev: Adding input device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard (/dev/input/mouse1)
+[   484.075] (II) No input driver specified, ignoring this device.
+[   484.075] (II) This device may have been added with another device file.
+[   484.075] (II) config/udev: Adding input device Corsair CORSAIR KATAR PRO Gaming Mouse (/dev/input/mouse0)
+[   484.075] (II) No input driver specified, ignoring this device.
+[   484.075] (II) This device may have been added with another device file.
+[   484.076] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=9 (/dev/input/event13)
+[   484.076] (II) No input driver specified, ignoring this device.
+[   484.076] (II) This device may have been added with another device file.
+[   484.076] (II) config/udev: removing device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard
+[   484.076] (II) UnloadModule: "libinput"
+[   484.076] (II) config/udev: Adding input device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard (/dev/input/event8)
+[   484.076] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Applying InputClass "libinput pointer catchall"
+[   484.076] (II) Using input driver 'libinput' for 'Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard'
+[   484.076] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: always reports core events
+[   484.076] (**) Option "Device" "/dev/input/event8"
+[   484.085] (II) event8  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: is tagged by udev as: Mouse
+[   484.090] (II) event8  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device is a pointer
+[   484.090] (II) event8  - Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: device removed
+[   484.091] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Step value 0 was provided, libinput Fallback acceleration function is used.
+[   484.091] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Step value 0 was provided, libinput Fallback acceleration function is used.
+[   484.091] (II) libinput: Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: Step value 0 was provided, libinput Fallback acceleration function is used.
+[   484.091] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2.3/1-2.3:1.3/0003:1B1C:1BFF.000A/input/input8/event8"
+[   484.091] (II) XINPUT: Adding extended input device "Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard" (type: MOUSE, id 10)
+[   484.091] (**) Option "AccelerationScheme" "none"
+[   484.091] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) selected scheme none/0
+[   484.091] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) acceleration factor: 2.000
+[   484.091] (**) Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard: (accel) acceleration threshold: 4
+[   484.091] (II) config/udev: removing device Corsair CORSAIR KATAR PRO Gaming Mouse
+[   484.091] (II) UnloadModule: "libinput"
+[   484.091] (II) config/udev: Adding input device Corsair CORSAIR KATAR PRO Gaming Mouse (/dev/input/event3)
+[   484.091] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: Applying InputClass "libinput pointer catchall"
+[   484.091] (II) Using input driver 'libinput' for 'Corsair CORSAIR KATAR PRO Gaming Mouse'
+[   484.091] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: always reports core events
+[   484.091] (**) Option "Device" "/dev/input/event3"
+[   484.092] (II) event3  - Corsair CORSAIR KATAR PRO Gaming Mouse: is tagged by udev as: Mouse
+[   484.092] (II) event3  - Corsair CORSAIR KATAR PRO Gaming Mouse: device is a pointer
+[   484.092] (II) event3  - Corsair CORSAIR KATAR PRO Gaming Mouse: device removed
+[   484.092] (II) libinput: Corsair CORSAIR KATAR PRO Gaming Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[   484.092] (II) libinput: Corsair CORSAIR KATAR PRO Gaming Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[   484.092] (II) libinput: Corsair CORSAIR KATAR PRO Gaming Mouse: Step value 0 was provided, libinput Fallback acceleration function is used.
+[   484.092] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-3/1-3:1.0/0003:1B1C:1B93.0001/input/input3/event3"
+[   484.092] (II) XINPUT: Adding extended input device "Corsair CORSAIR KATAR PRO Gaming Mouse" (type: MOUSE, id 11)
+[   484.092] (**) Option "AccelerationScheme" "none"
+[   484.092] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: (accel) selected scheme none/0
+[   484.092] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: (accel) acceleration factor: 2.000
+[   484.092] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: (accel) acceleration threshold: 4
+[   484.093] (II) config/udev: Adding input device Corsair CORSAIR K70 CORE RGB Mechanical Gaming Keyboard (/dev/input/js2)
+[   484.093] (II) No input driver specified, ignoring this device.
+[   484.093] (II) This device may have been added with another device file.
+[   484.093] (II) config/udev: Adding input device Corsair CORSAIR KATAR PRO Gaming Mouse (/dev/input/js0)
+[   484.094] (II) No input driver specified, ignoring this device.
+[   484.094] (II) This device may have been added with another device file.
+[   484.094] (II) config/udev: Adding input device PC Speaker (/dev/input/event9)
+[   484.094] (II) No input driver specified, ignoring this device.
+[   484.094] (II) This device may have been added with another device file.
+[   484.094] (II) config/udev: Adding input device HDA Intel PCH Line Out (/dev/input/event18)
+[   484.094] (II) No input driver specified, ignoring this device.
+[   484.094] (II) This device may have been added with another device file.
+[   484.094] (II) config/udev: Adding input device HDA Intel PCH Line (/dev/input/event17)
+[   484.094] (II) No input driver specified, ignoring this device.
+[   484.094] (II) This device may have been added with another device file.
+[   484.095] (II) config/udev: Adding input device HDA Intel PCH Rear Mic (/dev/input/event15)
+[   484.095] (II) No input driver specified, ignoring this device.
+[   484.095] (II) This device may have been added with another device file.
+[   484.095] (II) config/udev: removing device Corsair CORSAIR KATAR PRO Gaming Mouse
+[   484.095] (II) UnloadModule: "libinput"
+[   484.095] (II) config/udev: Adding input device Corsair CORSAIR KATAR PRO Gaming Mouse (/dev/input/event4)
+[   484.095] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: Applying InputClass "libinput keyboard catchall"
+[   484.095] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: Applying InputClass "system-keyboard"
+[   484.095] (II) Using input driver 'libinput' for 'Corsair CORSAIR KATAR PRO Gaming Mouse'
+[   484.095] (**) Corsair CORSAIR KATAR PRO Gaming Mouse: always reports core events
+[   484.095] (**) Option "Device" "/dev/input/event4"
+[   484.096] (II) event4  - Corsair CORSAIR KATAR PRO Gaming Mouse: is tagged by udev as: Keyboard
+[   484.096] (II) event4  - Corsair CORSAIR KATAR PRO Gaming Mouse: device is a keyboard
+[   484.096] (II) event4  - Corsair CORSAIR KATAR PRO Gaming Mouse: device removed
+[   484.096] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-3/1-3:1.3/0003:1B1C:1B93.0004/input/input4/event4"
+[   484.096] (II) XINPUT: Adding extended input device "Corsair CORSAIR KATAR PRO Gaming Mouse" (type: KEYBOARD, id 12)
+[   484.096] (**) Option "xkb_layout" "us"
+[   484.096] (WW) Option "xkb_variant" requires a string value
+[   484.099] (II) config/udev: Adding input device HDA Intel PCH Front Headphone (/dev/input/event19)
+[   484.099] (II) No input driver specified, ignoring this device.
+[   484.099] (II) This device may have been added with another device file.
+[   484.099] (II) config/udev: Adding input device HDA Intel PCH Front Mic (/dev/input/event16)
+[   484.099] (II) No input driver specified, ignoring this device.
+[   484.099] (II) This device may have been added with another device file.
+[   484.099] (II) config/udev: removing device Yoyodyne Consulting UAC1 DAC
+[   484.099] (II) UnloadModule: "libinput"
+[   484.100] (II) config/udev: Adding input device Yoyodyne Consulting UAC1 DAC (/dev/input/event5)
+[   484.100] (**) Yoyodyne Consulting UAC1 DAC: Applying InputClass "libinput keyboard catchall"
+[   484.100] (**) Yoyodyne Consulting UAC1 DAC: Applying InputClass "system-keyboard"
+[   484.100] (II) Using input driver 'libinput' for 'Yoyodyne Consulting UAC1 DAC'
+[   484.100] (**) Yoyodyne Consulting UAC1 DAC: always reports core events
+[   484.100] (**) Option "Device" "/dev/input/event5"
+[   484.101] (II) event5  - Yoyodyne Consulting UAC1 DAC: is tagged by udev as: Keyboard
+[   484.101] (II) event5  - Yoyodyne Consulting UAC1 DAC: device is a keyboard
+[   484.101] (II) event5  - Yoyodyne Consulting UAC1 DAC: device removed
+[   484.101] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-4/1-4:1.0/0003:1852:5110.0005/input/input5/event5"
+[   484.101] (II) XINPUT: Adding extended input device "Yoyodyne Consulting UAC1 DAC" (type: KEYBOARD, id 13)
+[   484.101] (**) Option "xkb_layout" "us"
+[   484.101] (WW) Option "xkb_variant" requires a string value

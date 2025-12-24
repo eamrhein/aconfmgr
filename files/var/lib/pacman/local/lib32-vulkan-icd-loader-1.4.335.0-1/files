@@ -1,0 +1,14 @@
+%FILES%
+usr/
+usr/lib32/
+usr/lib32/cmake/
+usr/lib32/cmake/VulkanLoader/
+usr/lib32/cmake/VulkanLoader/VulkanLoaderConfig-release.cmake
+usr/lib32/cmake/VulkanLoader/VulkanLoaderConfig.cmake
+usr/lib32/cmake/VulkanLoader/VulkanLoaderConfigVersion.cmake
+usr/lib32/libvulkan.so
+usr/lib32/libvulkan.so.1
+usr/lib32/libvulkan.so.1.4.335
+usr/lib32/pkgconfig/
+usr/lib32/pkgconfig/vulkan.pc
+

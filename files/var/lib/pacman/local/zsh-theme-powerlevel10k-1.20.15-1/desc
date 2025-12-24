@@ -1,0 +1,54 @@
+%NAME%
+zsh-theme-powerlevel10k
+
+%VERSION%
+1.20.15-1
+
+%BASE%
+zsh-theme-powerlevel10k
+
+%DESC%
+Powerlevel10k is a theme for Zsh. It emphasizes speed, flexibility and out-of-the-box experience.
+
+%URL%
+https://github.com/romkatv/powerlevel10k
+
+%ARCH%
+x86_64
+
+%INSTALLED_DB%
+cachyos
+
+%BUILDDATE%
+1746803097
+
+%INSTALLDATE%
+1765224651
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+3496551
+
+%LICENSE%
+MIT
+
+%VALIDATION%
+pgp
+
+%REPLACES%
+zsh-theme-powerlevel9k
+
+%DEPENDS%
+glibc
+zsh
+
+%OPTDEPENDS%
+ttf-meslo-nerd-font-powerlevel10k: recommended font
+powerline-fonts: patched fonts for powerline
+ttf-font-nerd: full choice of style options
+
+%XDATA%
+pkgtype=pkg
+

@@ -1,0 +1,9 @@
+%FILES%
+usr/
+usr/share/
+usr/share/fontconfig/
+usr/share/fontconfig/conf.avail/
+usr/share/fontconfig/conf.avail/75-noto-color-emoji.conf
+usr/share/fontconfig/conf.default/
+usr/share/fontconfig/conf.default/75-noto-color-emoji.conf
+

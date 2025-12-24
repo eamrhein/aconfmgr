@@ -1,0 +1,19 @@
+%FILES%
+etc/
+etc/sdboot-manage.conf
+etc/sdboot-manage.conf.d/
+usr/
+usr/bin/
+usr/bin/sdboot-manage
+usr/lib/
+usr/lib/sdboot-manage.conf.d/
+usr/share/
+usr/share/libalpm/
+usr/share/libalpm/hooks/
+usr/share/libalpm/hooks/sdboot-kernel-remove.hook
+usr/share/libalpm/hooks/sdboot-kernel-update.hook
+usr/share/libalpm/hooks/sdboot-systemd-update.hook
+
+%BACKUP%
+etc/sdboot-manage.conf	7631d247a306aca97815543cd86790f3
+

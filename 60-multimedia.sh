@@ -1,0 +1,17 @@
+AddPackage pipewire-alsa
+AddPackage pipewire-pulse
+AddPackage wireplumber
+AddPackage pavucontrol
+AddPackage playerctl
+AddPackage mpv
+AddPackage vlc-plugins-all
+AddPackage ffmpegthumbnailer
+AddPackage gst-libav
+AddPackage gst-plugins-bad
+AddPackage gst-plugins-ugly
+AddPackage gst-plugin-va
+AddPackage gst-plugin-pipewire
+AddPackage libdvdcss
+AddPackage poppler-glib
+AddPackage libgsf
+AddPackage libopenraw

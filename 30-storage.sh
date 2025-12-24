@@ -1,0 +1,19 @@
+AddPackage btrfs-progs
+AddPackage btrfs-assistant
+AddPackage snapper
+AddPackage mdadm
+AddPackage lvm2
+AddPackage cryptsetup
+AddPackage device-mapper
+AddPackage dmraid
+AddPackage dosfstools
+AddPackage e2fsprogs
+AddPackage exfatprogs
+AddPackage xfsprogs
+AddPackage f2fs-tools
+AddPackage fsarchiver
+AddPackage smartmontools
+AddPackage sg3_utils
+AddPackage lsscsi
+AddPackage hdparm
+

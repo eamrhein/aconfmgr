@@ -1,0 +1,11 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/visualization/
+usr/lib/vlc/plugins/visualization/libglspectrum_plugin.so
+usr/lib/vlc/plugins/visualization/libgoom_plugin.so
+usr/lib/vlc/plugins/visualization/libprojectm_plugin.so
+usr/lib/vlc/plugins/visualization/libvisual_plugin.so
+

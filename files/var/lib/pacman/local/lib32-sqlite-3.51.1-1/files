@@ -1,0 +1,13 @@
+%FILES%
+usr/
+usr/lib32/
+usr/lib32/libsqlite3.so
+usr/lib32/libsqlite3.so.0
+usr/lib32/libsqlite3.so.3.51.1
+usr/lib32/pkgconfig/
+usr/lib32/pkgconfig/sqlite3.pc
+usr/share/
+usr/share/licenses/
+usr/share/licenses/lib32-sqlite/
+usr/share/licenses/lib32-sqlite/license.txt
+

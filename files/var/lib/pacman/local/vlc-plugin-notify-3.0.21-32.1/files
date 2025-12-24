@@ -1,0 +1,8 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/notify/
+usr/lib/vlc/plugins/notify/libnotify_plugin.so
+

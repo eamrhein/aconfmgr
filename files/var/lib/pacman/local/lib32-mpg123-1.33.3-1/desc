@@ -1,0 +1,56 @@
+%NAME%
+lib32-mpg123
+
+%VERSION%
+1.33.3-1
+
+%BASE%
+lib32-mpg123
+
+%DESC%
+Console based real time MPEG Audio Player for Layer 1, 2 and 3 (32-bit)
+
+%URL%
+https://mpg123.de/
+
+%ARCH%
+x86_64
+
+%BUILDDATE%
+1762013239
+
+%INSTALLDATE%
+1765050862
+
+%PACKAGER%
+Sven-Hendrik Haase <svenstaro@archlinux.org>
+
+%SIZE%
+779231
+
+%REASON%
+1
+
+%LICENSE%
+LGPL-2.1-only
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+lib32-alsa-lib
+mpg123
+
+%OPTDEPENDS%
+lib32-sdl2: for sdl audio support
+lib32-jack: for jack audio support
+lib32-libpulse: for pulse audio support
+
+%PROVIDES%
+libmpg123.so=0-32
+libout123.so=0-32
+libsyn123.so=0-32
+
+%XDATA%
+pkgtype=pkg
+

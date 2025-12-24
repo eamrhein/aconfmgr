@@ -1,0 +1,49 @@
+%NAME%
+python-markdown
+
+%VERSION%
+3.10.0-1
+
+%BASE%
+python-markdown
+
+%DESC%
+Python implementation of John Gruber's Markdown
+
+%URL%
+https://python-markdown.github.io/
+
+%ARCH%
+any
+
+%BUILDDATE%
+1762203171
+
+%INSTALLDATE%
+1765060305
+
+%PACKAGER%
+Caleb Maclennan <alerque@archlinux.org>
+
+%SIZE%
+1074235
+
+%REASON%
+1
+
+%LICENSE%
+BSD-3-Clause
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+python
+
+%OPTDEPENDS%
+python-yaml: parse Python in YAML metadata
+python-pygments: Code highlighting
+
+%XDATA%
+pkgtype=pkg
+

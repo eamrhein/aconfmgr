@@ -1,0 +1,8 @@
+%FILES%
+etc/
+etc/pacman.d/
+etc/pacman.d/cachyos-v3-mirrorlist
+
+%BACKUP%
+etc/pacman.d/cachyos-v3-mirrorlist	97fea9da54e8be0b84f65de0912ee8d7
+

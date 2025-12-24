@@ -1,0 +1,8 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/access_output/
+usr/lib/vlc/plugins/access_output/libaccess_output_shout_plugin.so
+

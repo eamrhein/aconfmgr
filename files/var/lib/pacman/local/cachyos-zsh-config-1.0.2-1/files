@@ -1,0 +1,9 @@
+%FILES%
+etc/
+etc/skel/
+etc/skel/.zshrc
+usr/
+usr/share/
+usr/share/cachyos-zsh-config/
+usr/share/cachyos-zsh-config/cachyos-config.zsh
+

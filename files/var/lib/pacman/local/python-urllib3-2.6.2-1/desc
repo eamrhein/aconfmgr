@@ -1,0 +1,55 @@
+%NAME%
+python-urllib3
+
+%VERSION%
+2.6.2-1
+
+%BASE%
+python-urllib3
+
+%DESC%
+HTTP library with thread-safe connection pooling and file post support
+
+%URL%
+https://github.com/urllib3/urllib3
+
+%ARCH%
+any
+
+%INSTALLED_DB%
+extra
+
+%BUILDDATE%
+1765472753
+
+%INSTALLDATE%
+1765483389
+
+%PACKAGER%
+Daniel M. Capella <polyzen@archlinux.org>
+
+%SIZE%
+1359383
+
+%REASON%
+1
+
+%LICENSE%
+MIT
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+python
+
+%OPTDEPENDS%
+python-brotli: Brotli support
+python-brotlicffi: Brotli support
+python-h2: HTTP/2 support
+python-pysocks: SOCKS support
+python-backports-zstd: Zstandard support
+
+%XDATA%
+pkgtype=pkg
+

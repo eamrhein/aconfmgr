@@ -1,0 +1,8 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/codec/
+usr/lib/vlc/plugins/codec/libdav1d_plugin.so
+

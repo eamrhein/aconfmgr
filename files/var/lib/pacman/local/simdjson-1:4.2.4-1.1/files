@@ -1,0 +1,17 @@
+%FILES%
+usr/
+usr/include/
+usr/include/simdjson.h
+usr/lib/
+usr/lib/cmake/
+usr/lib/cmake/simdjson/
+usr/lib/cmake/simdjson/simdjson-config-version.cmake
+usr/lib/cmake/simdjson/simdjson-config.cmake
+usr/lib/cmake/simdjson/simdjsonTargets-none.cmake
+usr/lib/cmake/simdjson/simdjsonTargets.cmake
+usr/lib/libsimdjson.so
+usr/lib/libsimdjson.so.29
+usr/lib/libsimdjson.so.29.0.0
+usr/lib/pkgconfig/
+usr/lib/pkgconfig/simdjson.pc
+

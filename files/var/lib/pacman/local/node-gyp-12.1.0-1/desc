@@ -1,0 +1,52 @@
+%NAME%
+node-gyp
+
+%VERSION%
+12.1.0-1
+
+%BASE%
+node-gyp
+
+%DESC%
+Node.js native addon build tool
+
+%URL%
+https://github.com/nodejs/node-gyp
+
+%ARCH%
+any
+
+%BUILDDATE%
+1762987892
+
+%INSTALLDATE%
+1765220873
+
+%PACKAGER%
+Daniel M. Capella <polyzen@archlinux.org>
+
+%SIZE%
+9152669
+
+%REASON%
+1
+
+%LICENSE%
+MIT
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+nodejs
+nodejs-nopt
+semver
+
+%OPTDEPENDS%
+gcc: to build C++ modules
+make: to build C++ modules
+python: to build C++ modules
+
+%XDATA%
+pkgtype=pkg
+

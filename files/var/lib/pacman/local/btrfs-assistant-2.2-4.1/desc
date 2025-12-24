@@ -1,0 +1,54 @@
+%NAME%
+btrfs-assistant
+
+%VERSION%
+2.2-4.1
+
+%BASE%
+btrfs-assistant
+
+%DESC%
+An application for managing BTRFS subvolumes and Snapper snapshots
+
+%URL%
+https://gitlab.com/btrfs-assistant/btrfs-assistant
+
+%ARCH%
+x86_64_v3
+
+%INSTALLED_DB%
+cachyos-extra-v3
+
+%BUILDDATE%
+1760118409
+
+%INSTALLDATE%
+1765048816
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+544992
+
+%LICENSE%
+GPL-3.0-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+qt6-base
+qt6-svg
+polkit
+util-linux
+btrfs-progs
+diffutils
+
+%OPTDEPENDS%
+snapper: Snapper support
+btrfsmaintenance: Btrfs maintenance support
+
+%XDATA%
+pkgtype=pkg
+

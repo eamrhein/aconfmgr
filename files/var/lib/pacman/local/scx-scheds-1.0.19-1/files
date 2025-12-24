@@ -1,0 +1,19 @@
+%FILES%
+usr/
+usr/bin/
+usr/bin/scx_beerland
+usr/bin/scx_bpfland
+usr/bin/scx_chaos
+usr/bin/scx_cosmos
+usr/bin/scx_flash
+usr/bin/scx_lavd
+usr/bin/scx_layered
+usr/bin/scx_p2dq
+usr/bin/scx_rustland
+usr/bin/scx_rusty
+usr/bin/scx_tickless
+usr/bin/scxtop
+
+%BACKUP%
+etc/default/scx	(null)
+

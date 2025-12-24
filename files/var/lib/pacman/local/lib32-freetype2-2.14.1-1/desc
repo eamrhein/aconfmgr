@@ -1,0 +1,56 @@
+%NAME%
+lib32-freetype2
+
+%VERSION%
+2.14.1-1
+
+%BASE%
+lib32-freetype2
+
+%DESC%
+Font rasterization library (32-bit)
+
+%URL%
+https://www.freetype.org/
+
+%ARCH%
+x86_64
+
+%BUILDDATE%
+1757596557
+
+%INSTALLDATE%
+1765050860
+
+%PACKAGER%
+Jan Alexander Steffens (heftig) <heftig@archlinux.org>
+
+%SIZE%
+819434
+
+%REASON%
+1
+
+%LICENSE%
+FTL OR GPL-2.0-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+freetype2
+lib32-brotli
+lib32-bzip2
+lib32-glibc
+lib32-libpng
+lib32-zlib
+
+%OPTDEPENDS%
+lib32-harfbuzz: Improved autohinting
+
+%PROVIDES%
+libfreetype.so=6-32
+
+%XDATA%
+pkgtype=pkg
+

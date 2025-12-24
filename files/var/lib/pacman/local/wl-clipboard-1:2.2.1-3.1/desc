@@ -1,0 +1,50 @@
+%NAME%
+wl-clipboard
+
+%VERSION%
+1:2.2.1-3.1
+
+%BASE%
+wl-clipboard
+
+%DESC%
+Command-line copy/paste utilities for Wayland
+
+%URL%
+https://github.com/bugaevc/wl-clipboard
+
+%ARCH%
+x86_64_v3
+
+%INSTALLED_DB%
+cachyos-extra-v3
+
+%BUILDDATE%
+1751126568
+
+%INSTALLDATE%
+1765048874
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+102679
+
+%LICENSE%
+GPL-3.0-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+glibc
+wayland
+
+%OPTDEPENDS%
+xdg-utils: for content type inference in wl-copy
+mailcap: for type inference in wl-paste
+
+%XDATA%
+pkgtype=pkg
+

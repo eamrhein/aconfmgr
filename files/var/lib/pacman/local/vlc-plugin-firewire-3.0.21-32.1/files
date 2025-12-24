@@ -1,0 +1,9 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/access/
+usr/lib/vlc/plugins/access/libdc1394_plugin.so
+usr/lib/vlc/plugins/access/libdv1394_plugin.so
+

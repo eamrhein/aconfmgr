@@ -1,0 +1,52 @@
+%NAME%
+python-requests
+
+%VERSION%
+2.32.5-1
+
+%BASE%
+python-requests
+
+%DESC%
+Python HTTP for Humans
+
+%URL%
+https://requests.readthedocs.io/
+
+%ARCH%
+any
+
+%BUILDDATE%
+1755564483
+
+%INSTALLDATE%
+1765050891
+
+%PACKAGER%
+Daniel M. Capella <polyzen@archlinux.org>
+
+%SIZE%
+622472
+
+%REASON%
+1
+
+%LICENSE%
+Apache-2.0
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+ca-certificates
+python-charset-normalizer
+python-idna
+python-urllib3
+
+%OPTDEPENDS%
+python-chardet: alternative character encoding library
+python-pysocks: SOCKS proxy support
+
+%XDATA%
+pkgtype=pkg
+

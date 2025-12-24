@@ -1,0 +1,52 @@
+%NAME%
+libnewt
+
+%VERSION%
+0.52.25-1.1
+
+%BASE%
+libnewt
+
+%DESC%
+Not Erik's Windowing Toolkit - text mode windowing with slang
+
+%URL%
+https://pagure.io/newt
+
+%ARCH%
+x86_64_v3
+
+%BUILDDATE%
+1743292494
+
+%INSTALLDATE%
+1765048868
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+310305
+
+%REASON%
+1
+
+%LICENSE%
+GPL-2.0-only
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+glibc
+gpm
+popt
+slang
+
+%OPTDEPENDS%
+python: libnewt support with the _snack module
+tcl: whiptcl support
+
+%XDATA%
+pkgtype=pkg
+

@@ -1,0 +1,8 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/logger/
+usr/lib/vlc/plugins/logger/libsd_journal_plugin.so
+

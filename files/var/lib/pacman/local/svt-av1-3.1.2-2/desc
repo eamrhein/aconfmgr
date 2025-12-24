@@ -1,0 +1,46 @@
+%NAME%
+svt-av1
+
+%VERSION%
+3.1.2-2
+
+%BASE%
+svt-av1
+
+%DESC%
+Scalable Video Technology AV1 encoder and decoder
+
+%URL%
+https://gitlab.com/AOMediaCodec/SVT-AV1
+
+%ARCH%
+x86_64_v3
+
+%BUILDDATE%
+1756656271
+
+%INSTALLDATE%
+1765048868
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+7677810
+
+%REASON%
+1
+
+%LICENSE%
+BSD
+custom: Alliance for Open Media Patent License 1.0
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+glibc
+
+%XDATA%
+pkgtype=pkg
+

@@ -1,0 +1,62 @@
+%NAME%
+linux-cachyos-lts
+
+%VERSION%
+6.12.63-2
+
+%BASE%
+linux-cachyos-lts
+
+%DESC%
+The Linux BORE + Cachy Sauce Kernel by CachyOS with other patches and improvements - Long Term Service kernel and modules
+
+%URL%
+https://github.com/CachyOS/linux-cachyos
+
+%ARCH%
+x86_64_v3
+
+%INSTALLED_DB%
+cachyos-v3
+
+%BUILDDATE%
+1766099236
+
+%INSTALLDATE%
+1766173581
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+150880598
+
+%LICENSE%
+GPL-2.0-only
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+coreutils
+kmod
+initramfs
+
+%OPTDEPENDS%
+wireless-regdb: to set the correct wireless channels of your country
+linux-firmware: firmware images needed for some devices
+modprobed-db: Keeps track of EVERY kernel module that has ever been probed - useful for those of us who make localmodconfig
+scx-scheds: to use sched-ext schedulers
+
+%PROVIDES%
+VIRTUALBOX-GUEST-MODULES
+WIREGUARD-MODULE
+KSMBD-MODULE
+V4L2LOOPBACK-MODULE
+NTSYNC-MODULE
+VHBA-MODULE
+ADIOS-MODULE
+
+%XDATA%
+pkgtype=split
+

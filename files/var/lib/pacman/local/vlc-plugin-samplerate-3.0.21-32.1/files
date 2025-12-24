@@ -1,0 +1,8 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/audio_filter/
+usr/lib/vlc/plugins/audio_filter/libsamplerate_plugin.so
+

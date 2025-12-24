@@ -1,0 +1,51 @@
+%NAME%
+python-wheel
+
+%VERSION%
+0.45.1-1
+
+%BASE%
+python-wheel
+
+%DESC%
+A built-package format for Python
+
+%URL%
+https://pypi.python.org/pypi/wheel
+
+%ARCH%
+any
+
+%BUILDDATE%
+1742272840
+
+%INSTALLDATE%
+1765050869
+
+%PACKAGER%
+George Rawlinson <grawlinson@archlinux.org>
+
+%SIZE%
+295051
+
+%REASON%
+1
+
+%LICENSE%
+MIT
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+python
+python-packaging
+
+%OPTDEPENDS%
+python-keyring: for wheel.signatures
+python-xdg: for wheel.signatures
+python-setuptools: for legacy bdist_wheel subcommand
+
+%XDATA%
+pkgtype=pkg
+

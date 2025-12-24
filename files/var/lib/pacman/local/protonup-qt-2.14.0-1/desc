@@ -1,0 +1,70 @@
+%NAME%
+protonup-qt
+
+%VERSION%
+2.14.0-1
+
+%BASE%
+protonup-qt
+
+%DESC%
+Install and manage Proton-GE and Luxtorpeda for Steam and Wine-GE for Lutris
+
+%URL%
+https://davidotek.github.io/protonup-qt
+
+%ARCH%
+any
+
+%INSTALLED_DB%
+cachyos
+
+%BUILDDATE%
+1758611529
+
+%INSTALLDATE%
+1766115919
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+1859751
+
+%LICENSE%
+GPL-3.0-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+pyside6
+python-inputs
+python-psutil
+python-pyaml
+python-pyxdg
+python-requests
+python-steam
+python-vdf
+python-zstandard
+qt6-tools
+which
+
+%OPTDEPENDS%
+dosbox: required for Boxtron
+git: required for SteamTinkerLaunch
+inotify-tools: required for Boxtron & Roberta
+scummvm: required for Roberta
+timidity++: required for Boxtron
+unzip: required for SteamTinkerLaunch
+wget: required for SteamTinkerLaunch
+xdotool: required for SteamTinkerLaunch
+xorg-xprop: required for SteamTinkerLaunch
+xorg-xrandr: required for SteamTinkerLaunch
+xorg-xwininfo: required for SteamTinkerLaunch
+xxd: required for SteamTinkerLaunch
+yad: required for SteamTinkerLaunch
+
+%XDATA%
+pkgtype=pkg
+

@@ -1,0 +1,46 @@
+%NAME%
+lib32-libx11
+
+%VERSION%
+1.8.12-2
+
+%BASE%
+lib32-libx11
+
+%DESC%
+X11 client-side library (32-bit)
+
+%URL%
+https://gitlab.freedesktop.org/xorg/lib/libx11
+
+%ARCH%
+x86_64
+
+%BUILDDATE%
+1753304328
+
+%INSTALLDATE%
+1765048792
+
+%PACKAGER%
+Levente Polyak <anthraxx@archlinux.org>
+
+%SIZE%
+1338677
+
+%REASON%
+1
+
+%LICENSE%
+MIT AND X11
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+lib32-libxcb
+libx11
+
+%XDATA%
+pkgtype=pkg
+

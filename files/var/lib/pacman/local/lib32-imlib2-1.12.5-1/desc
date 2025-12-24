@@ -1,0 +1,58 @@
+%NAME%
+lib32-imlib2
+
+%VERSION%
+1.12.5-1
+
+%BASE%
+lib32-imlib2
+
+%DESC%
+Library that does image file loading and saving as well as rendering, manipulation, arbitrary polygon support, lib32
+
+%URL%
+https://sourceforge.net/projects/enlightenment/
+
+%ARCH%
+x86_64
+
+%BUILDDATE%
+1744010946
+
+%INSTALLDATE%
+1765050862
+
+%PACKAGER%
+Christian Hesse <eworm@archlinux.org>
+
+%SIZE%
+691841
+
+%REASON%
+1
+
+%LICENSE%
+BSD
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+imlib2
+lib32-bzip2
+lib32-freetype2
+lib32-giflib
+lib32-libjpeg-turbo
+lib32-libpng
+lib32-libtiff
+lib32-libxext
+lib32-xz
+
+%OPTDEPENDS%
+lib32-libid3tag: ID3 loader
+lib32-librsvg: SVG loader
+lib32-libwebp: WEBP loader
+
+%XDATA%
+pkgtype=pkg
+

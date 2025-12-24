@@ -1,0 +1,51 @@
+%NAME%
+paru
+
+%VERSION%
+2.1.0-2
+
+%BASE%
+paru
+
+%DESC%
+Feature packed AUR helper
+
+%URL%
+https://github.com/morganamilo/paru
+
+%ARCH%
+x86_64
+
+%INSTALLED_DB%
+cachyos
+
+%BUILDDATE%
+1762728903
+
+%INSTALLDATE%
+1765654808
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+8236388
+
+%LICENSE%
+GPL-3.0-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+git
+pacman
+libalpm.so>=14
+
+%OPTDEPENDS%
+bat: colored pkgbuild printing
+devtools: build in chroot and downloading pkgbuilds
+
+%XDATA%
+pkgtype=pkg
+

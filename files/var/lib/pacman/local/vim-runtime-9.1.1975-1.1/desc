@@ -1,0 +1,50 @@
+%NAME%
+vim-runtime
+
+%VERSION%
+9.1.1975-1.1
+
+%BASE%
+vim
+
+%DESC%
+Vi Improved, a highly configurable, improved version of the vi text editor (shared runtime)
+
+%URL%
+https://www.vim.org
+
+%ARCH%
+x86_64_v3
+
+%INSTALLED_DB%
+cachyos-extra-v3
+
+%BUILDDATE%
+1765577577
+
+%INSTALLDATE%
+1765654808
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+38757090
+
+%REASON%
+1
+
+%LICENSE%
+custom:vim
+
+%VALIDATION%
+pgp
+
+%OPTDEPENDS%
+sh: support for some tools and macros
+python: demoserver example tool
+gawk: mve tools upport
+
+%XDATA%
+pkgtype=split
+

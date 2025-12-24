@@ -1,0 +1,64 @@
+%NAME%
+octopi
+
+%VERSION%
+0.18.1-2
+
+%BASE%
+octopi
+
+%DESC%
+A powerful Pacman frontend using Qt libs
+
+%URL%
+https://github.com/aarnt/octopi
+
+%ARCH%
+x86_64
+
+%INSTALLED_DB%
+cachyos
+
+%BUILDDATE%
+1764938921
+
+%INSTALLDATE%
+1765654808
+
+%PACKAGER%
+CachyOS <admin@cachyos.org>
+
+%SIZE%
+7927711
+
+%LICENSE%
+GPL-2.0-or-later
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+qt6-multimedia
+qtermwidget
+pacman
+pacman-contrib
+qt-sudo
+
+%OPTDEPENDS%
+inxi: for SysInfo log
+lsb-release: for SysInfo log
+mhwd: for SysInfo log
+pacaur: for AUR support
+pacmanlogviewer: to view pacman log files
+paru: for AUR support
+pikaur: for AUR support
+systemd: for SysInfo log
+trizen: for AUR support
+yay: for AUR support
+
+%CONFLICTS%
+alpm_octopi_utils
+
+%XDATA%
+pkgtype=pkg
+

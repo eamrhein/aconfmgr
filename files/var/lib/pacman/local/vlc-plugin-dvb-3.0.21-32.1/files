@@ -1,0 +1,12 @@
+%FILES%
+usr/
+usr/lib/
+usr/lib/vlc/
+usr/lib/vlc/plugins/
+usr/lib/vlc/plugins/access/
+usr/lib/vlc/plugins/access/libdvb_plugin.so
+usr/lib/vlc/plugins/demux/
+usr/lib/vlc/plugins/demux/libts_plugin.so
+usr/lib/vlc/plugins/mux/
+usr/lib/vlc/plugins/mux/libmux_ts_plugin.so
+

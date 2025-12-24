@@ -1,0 +1,46 @@
+%NAME%
+wqy-zenhei
+
+%VERSION%
+0.9.45-10
+
+%BASE%
+wqy-zenhei
+
+%DESC%
+A Hei Ti Style (sans-serif) Chinese Outline Font.
+
+%URL%
+https://wenq.org/enindex.cgi
+
+%ARCH%
+any
+
+%BUILDDATE%
+1720923216
+
+%INSTALLDATE%
+1765050892
+
+%PACKAGER%
+T.J. Townsend <blakkheim@archlinux.org>
+
+%SIZE%
+16796101
+
+%REASON%
+1
+
+%LICENSE%
+GPL2
+custom:"font embedding exception"
+
+%VALIDATION%
+pgp
+
+%DEPENDS%
+sh
+
+%XDATA%
+pkgtype=pkg
+
